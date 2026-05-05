@@ -1,0 +1,1001 @@
+Invoice ID,Branch,City,Customer type,Gender,Product line,Unit price,Quantity,Tax 5%,Total,Date,Time,Payment,cogs,gross margin percentage,gross income,Rating
+750-67-8428,West,Jaipur,Member,Female,Health and beauty,5975.2,7,2091.32,43917.72,1/5/2019,13:08,Ewallet,41826.4,4.761904762,2091.32,9.1
+226-31-3081,South,Delhi,Normal,Female,Electronic accessories,1222.4,5,305.6,6417.6,3/8/2019,10:29,Cash,6112.0,4.761904762,305.6,9.6
+631-41-3108,West,Hyderabad,Normal,Male,Home and lifestyle,3706.4,7,1297.24,27242.04,3/3/2019,13:23,Credit card,25944.8,4.761904762,1297.24,7.4
+123-19-1176,South,Lucknow,Member,Male,Health and beauty,4657.6,8,1863.04,39123.84,1/27/2019,20:33,Ewallet,37260.8,4.761904762,1863.04,8.4
+373-73-7910,East,Bangalore,Normal,Male,Sports and travel,6904.8,7,2416.68,50750.28,2/8/2019,10:37,Ewallet,48333.6,4.761904762,2416.68,5.3
+699-14-3026,South,Kolkata,Normal,Male,Electronic accessories,6831.2,7,2390.92,50209.32,3/25/2019,18:30,Ewallet,47818.4,4.761904762,2390.92,4.1
+355-53-5943,West,Chennai,Member,Female,Electronic accessories,5507.2,6,1652.16,34695.36,2/25/2019,14:36,Ewallet,33043.2,4.761904762,1652.16,5.8
+315-22-5665,West,Bangalore,Normal,Female,Home and lifestyle,5884.8,10,2942.4,61790.4,2/24/2019,11:38,Ewallet,58848.0,4.761904762,2942.4,8.0
+665-32-9167,West,Chennai,Member,Female,Health and beauty,2900.8,2,290.08,6091.68,1/10/2019,17:15,Credit card,5801.6,4.761904762,290.08,7.2
+692-92-5582,South,Delhi,Member,Female,Food and beverages,4387.2,3,658.08,13819.68,2/20/2019,13:27,Credit card,13161.6,4.761904762,658.08,5.9
+351-62-0822,North,Delhi,Member,Female,Fashion accessories,1158.4,4,231.68,4865.28,2/6/2019,18:07,Ewallet,4633.6,4.761904762,231.68,4.5
+529-56-3974,East,Pune,Member,Male,Electronic accessories,2040.8,4,408.16,8571.36,3/9/2019,17:03,Cash,8163.2,4.761904762,408.16,6.8
+365-64-0515,West,Jaipur,Normal,Female,Electronic accessories,3756.0,5,939.0,19719.0,2/12/2019,10:25,Ewallet,18780.0,4.761904762,939.0,7.1
+252-56-2699,North,Delhi,Normal,Male,Food and beverages,3455.2,10,1727.6,36279.6,2/7/2019,16:48,Ewallet,34552.0,4.761904762,1727.6,8.2
+829-34-3910,South,Delhi,Normal,Female,Health and beauty,5710.4,10,2855.2,59959.2,3/29/2019,19:21,Cash,57104.0,4.761904762,2855.2,5.7
+299-46-1805,East,Ahmedabad,Member,Female,Sports and travel,7497.6,6,2249.28,47234.88,1/15/2019,16:19,Cash,44985.6,4.761904762,2249.28,4.5
+656-95-9349,North,Pune,Member,Female,Health and beauty,5514.4,7,1930.04,40530.84,3/11/2019,11:03,Credit card,38600.8,4.761904762,1930.04,4.6
+765-26-6951,South,Kolkata,Normal,Male,Sports and travel,5808.8,6,1742.64,36595.44,1/1/2019,10:39,Credit card,34852.8,4.761904762,1742.64,6.9
+329-62-1586,West,Mumbai,Normal,Male,Food and beverages,4373.6,3,656.04,13776.84,1/21/2019,18:00,Credit card,13120.8,4.761904762,656.04,8.6
+319-50-3348,East,Lucknow,Normal,Female,Home and lifestyle,3224.0,2,322.4,6770.4,3/11/2019,15:30,Ewallet,6448.0,4.761904762,322.4,4.4
+300-71-4605,South,Bangalore,Member,Male,Electronic accessories,6883.2,5,1720.8,36136.8,2/25/2019,11:24,Ewallet,34416.0,4.761904762,1720.8,4.8
+371-85-5789,East,Lucknow,Normal,Male,Health and beauty,7038.4,3,1055.76,22170.96,3/5/2019,10:40,Ewallet,21115.2,4.761904762,1055.76,5.1
+273-16-6619,East,Lucknow,Normal,Male,Home and lifestyle,2656.0,2,265.6,5577.6,3/15/2019,12:20,Credit card,5312.0,4.761904762,265.6,4.4
+636-48-8204,South,Hyderabad,Normal,Male,Electronic accessories,2764.8,5,691.2,14515.2,2/17/2019,11:15,Ewallet,13824.0,4.761904762,691.2,9.9
+549-59-1358,West,Bangalore,Member,Male,Sports and travel,7090.4,3,1063.56,22334.76,3/2/2019,17:36,Ewallet,21271.2,4.761904762,1063.56,6.0
+227-03-5010,South,Delhi,Member,Female,Home and lifestyle,4207.2,8,1682.88,35340.48,3/22/2019,19:20,Credit card,33657.6,4.761904762,1682.88,8.5
+649-29-6775,West,Jaipur,Normal,Male,Fashion accessories,2681.6,1,134.08,2815.68,2/8/2019,15:31,Cash,2681.6,4.761904762,134.08,6.7
+189-17-4241,South,Hyderabad,Normal,Female,Fashion accessories,7013.6,2,701.36,14728.56,3/10/2019,12:17,Credit card,14027.2,4.761904762,701.36,7.7
+145-94-9061,South,Bangalore,Normal,Female,Food and beverages,7068.8,5,1767.2,37111.2,1/25/2019,19:48,Cash,35344.0,4.761904762,1767.2,9.6
+848-62-7243,South,Jaipur,Normal,Male,Health and beauty,1991.2,9,896.04,18816.84,3/15/2019,15:36,Cash,17920.8,4.761904762,896.04,7.4
+871-79-8483,East,Kolkata,Normal,Male,Fashion accessories,7530.4,5,1882.6,39534.6,2/25/2019,19:39,Credit card,37652.0,4.761904762,1882.6,4.8
+149-71-6266,East,Hyderabad,Member,Male,Sports and travel,6245.6,9,2810.52,59020.92,1/28/2019,12:43,Cash,56210.4,4.761904762,2810.52,4.5
+640-49-2076,East,Kolkata,Normal,Male,Sports and travel,6702.4,8,2680.96,56300.16,1/10/2019,14:49,Cash,53619.2,4.761904762,2680.96,5.1
+595-11-5460,North,Mumbai,Normal,Male,Health and beauty,7726.4,2,772.64,16225.44,3/15/2019,10:12,Credit card,15452.8,4.761904762,772.64,5.1
+183-56-6882,North,Jaipur,Member,Female,Food and beverages,7953.6,4,1590.72,33405.12,2/6/2019,10:42,Ewallet,31814.4,4.761904762,1590.72,7.5
+232-16-2483,North,Ahmedabad,Member,Female,Sports and travel,5449.6,1,272.48,5722.08,1/7/2019,12:28,Ewallet,5449.6,4.761904762,272.48,6.8
+129-29-8530,East,Pune,Member,Male,Sports and travel,5009.6,5,1252.4,26300.4,3/10/2019,19:15,Ewallet,25048.0,4.761904762,1252.4,7.0
+272-65-1806,East,Pune,Normal,Female,Electronic accessories,4870.4,9,2191.68,46025.28,1/15/2019,17:17,Ewallet,43833.6,4.761904762,2191.68,4.7
+333-73-7901,North,Chennai,Normal,Female,Health and beauty,4393.6,8,1757.44,36906.24,3/23/2019,13:24,Ewallet,35148.8,4.761904762,1757.44,7.6
+777-82-7220,North,Hyderabad,Member,Male,Home and lifestyle,2409.6,8,963.84,20240.64,3/3/2019,13:01,Cash,19276.8,4.761904762,963.84,7.7
+280-35-5823,South,Hyderabad,Member,Female,Home and lifestyle,6937.6,1,346.88,7284.48,1/17/2019,18:45,Ewallet,6937.6,4.761904762,346.88,7.9
+554-53-8700,North,Ahmedabad,Member,Male,Home and lifestyle,4488.8,2,448.88,9426.48,2/2/2019,10:11,Cash,8977.6,4.761904762,448.88,6.3
+354-25-5821,South,Kolkata,Member,Female,Sports and travel,5529.6,6,1658.88,34836.48,2/8/2019,13:03,Cash,33177.6,4.761904762,1658.88,5.6
+228-96-1411,North,Hyderabad,Member,Female,Food and beverages,7896.0,8,3158.4,66326.4,3/4/2019,20:39,Cash,63168.0,4.761904762,3158.4,7.6
+617-15-4209,South,Ahmedabad,Member,Male,Health and beauty,1229.6,2,122.96,2582.16,3/16/2019,19:47,Cash,2459.2,4.761904762,122.96,7.2
+132-32-9879,West,Mumbai,Member,Female,Electronic accessories,7516.8,4,1503.36,31570.56,3/9/2019,18:00,Cash,30067.2,4.761904762,1503.36,9.5
+370-41-7321,East,Chennai,Member,Male,Health and beauty,4535.2,9,2040.84,42857.64,2/27/2019,17:24,Credit card,40816.8,4.761904762,2040.84,8.4
+727-46-3608,South,Kolkata,Member,Female,Food and beverages,1600.8,9,720.36,15127.56,2/6/2019,15:47,Ewallet,14407.2,4.761904762,720.36,4.1
+669-54-1719,West,Chennai,Member,Male,Electronic accessories,1514.4,6,454.32,9540.72,2/10/2019,12:45,Credit card,9086.4,4.761904762,454.32,8.1
+574-22-5561,South,Bangalore,Member,Female,Fashion accessories,6610.4,10,3305.2,69409.2,3/19/2019,17:08,Ewallet,66104.0,4.761904762,3305.2,7.9
+326-78-5178,West,Kolkata,Member,Male,Food and beverages,7312.0,7,2559.2,53743.2,2/3/2019,10:19,Cash,51184.0,4.761904762,2559.2,9.5
+162-48-8011,East,Jaipur,Member,Female,Food and beverages,3567.2,5,891.8,18727.8,2/10/2019,15:10,Cash,17836.0,4.761904762,891.8,8.5
+616-24-2851,East,Delhi,Member,Female,Fashion accessories,1429.6,4,285.92,6004.32,3/22/2019,14:42,Ewallet,5718.4,4.761904762,285.92,6.5
+778-71-5554,South,Hyderabad,Member,Male,Fashion accessories,1234.4,1,61.72,1296.12,1/25/2019,15:46,Credit card,1234.4,4.761904762,61.72,6.1
+242-55-6721,South,Mumbai,Normal,Male,Home and lifestyle,1292.8,2,129.28,2714.88,3/7/2019,11:49,Ewallet,2585.6,4.761904762,129.28,6.5
+399-46-5918,South,Jaipur,Normal,Female,Electronic accessories,6878.4,8,2751.36,57778.56,2/28/2019,19:01,Cash,55027.2,4.761904762,2751.36,8.2
+106-35-6779,West,Ahmedabad,Member,Male,Home and lifestyle,3547.2,2,354.72,7449.12,3/27/2019,11:26,Cash,7094.4,4.761904762,354.72,5.8
+635-40-6220,South,Lucknow,Normal,Male,Health and beauty,7168.0,8,2867.2,60211.2,2/7/2019,11:28,Ewallet,57344.0,4.761904762,2867.2,6.6
+817-48-8732,East,Chennai,Member,Female,Home and lifestyle,5788.0,10,2894.0,60774.0,1/20/2019,15:55,Cash,57880.0,4.761904762,2894.0,5.4
+120-06-4233,West,Kolkata,Normal,Male,Electronic accessories,2448.8,6,734.64,15427.44,3/12/2019,20:36,Cash,14692.8,4.761904762,734.64,9.3
+285-68-5083,West,Delhi,Member,Female,Sports and travel,1979.2,3,296.88,6234.48,2/15/2019,17:47,Credit card,5937.6,4.761904762,296.88,10.0
+803-83-5989,West,Chennai,Normal,Male,Home and lifestyle,4458.4,6,1337.52,28087.92,2/24/2019,10:55,Ewallet,26750.4,4.761904762,1337.52,7.0
+347-34-2234,South,Jaipur,Member,Female,Sports and travel,4405.6,9,1982.52,41632.92,2/3/2019,13:40,Ewallet,39650.4,4.761904762,1982.52,10.0
+199-75-8169,North,Kolkata,Member,Male,Sports and travel,1264.8,10,632.4,13280.4,3/6/2019,12:27,Credit card,12648.0,4.761904762,632.4,8.6
+853-23-2453,North,Chennai,Member,Male,Health and beauty,6059.2,4,1211.84,25448.64,2/14/2019,14:35,Cash,24236.8,4.761904762,1211.84,7.6
+877-22-3308,North,Pune,Member,Male,Health and beauty,1269.6,10,634.8,13330.8,3/13/2019,16:40,Cash,12696.0,4.761904762,634.8,5.8
+838-78-4295,South,Lucknow,Normal,Female,Health and beauty,2677.6,2,267.76,5622.96,2/10/2019,15:43,Ewallet,5355.2,4.761904762,267.76,6.7
+109-28-2512,North,Ahmedabad,Member,Female,Fashion accessories,7808.8,6,2342.64,49195.44,1/7/2019,15:01,Ewallet,46852.8,4.761904762,2342.64,9.9
+232-11-3025,East,Jaipur,Normal,Male,Sports and travel,6301.6,10,3150.8,66166.8,1/24/2019,10:04,Cash,63016.0,4.761904762,3150.8,6.4
+382-03-4532,West,Bangalore,Member,Female,Health and beauty,1466.4,1,73.32,1539.72,2/2/2019,18:50,Cash,1466.4,4.761904762,73.32,4.3
+393-65-2792,East,Pune,Normal,Male,Food and beverages,7158.4,10,3579.2,75163.2,1/6/2019,12:46,Credit card,71584.0,4.761904762,3579.2,9.6
+796-12-2025,West,Bangalore,Normal,Male,Fashion accessories,4969.6,10,2484.8,52180.8,2/11/2019,16:19,Cash,49696.0,4.761904762,2484.8,5.9
+510-95-6347,East,Lucknow,Member,Female,Food and beverages,3881.6,3,582.24,12227.04,3/5/2019,18:17,Ewallet,11644.8,4.761904762,582.24,4.0
+841-35-6630,North,Pune,Normal,Female,Electronic accessories,6072.8,6,1821.84,38258.64,3/9/2019,18:21,Cash,36436.8,4.761904762,1821.84,8.7
+287-21-9091,West,Chennai,Normal,Male,Home and lifestyle,5973.6,9,2688.12,56450.52,1/22/2019,10:55,Ewallet,53762.4,4.761904762,2688.12,9.4
+732-94-0499,East,Kolkata,Normal,Female,Electronic accessories,3332.0,10,1666.0,34986.0,1/13/2019,17:04,Credit card,33320.0,4.761904762,1666.0,5.4
+263-10-3913,South,Bangalore,Member,Male,Fashion accessories,3923.2,9,1765.44,37074.24,1/9/2019,14:20,Credit card,35308.8,4.761904762,1765.44,8.6
+381-20-0914,North,Lucknow,Member,Female,Fashion accessories,1600.8,9,720.36,15127.56,1/12/2019,15:48,Credit card,14407.2,4.761904762,720.36,5.7
+829-49-1914,West,Jaipur,Member,Female,Food and beverages,6264.8,10,3132.4,65780.4,3/5/2019,16:24,Ewallet,62648.0,4.761904762,3132.4,6.6
+756-01-7507,West,Pune,Normal,Female,Health and beauty,1630.4,5,407.6,8559.6,1/22/2019,18:56,Cash,8152.0,4.761904762,407.6,6.0
+870-72-4431,North,Bangalore,Normal,Female,Health and beauty,7935.2,6,2380.56,49991.76,1/21/2019,14:42,Credit card,47611.2,4.761904762,2380.56,5.5
+847-38-7188,South,Delhi,Normal,Female,Food and beverages,7734.4,3,1160.16,24363.36,1/26/2019,19:56,Ewallet,23203.2,4.761904762,1160.16,6.4
+480-63-2856,West,Lucknow,Normal,Male,Food and beverages,1540.0,8,616.0,12936.0,1/23/2019,18:37,Ewallet,12320.0,4.761904762,616.0,6.6
+787-56-0757,East,Delhi,Member,Female,Food and beverages,6428.8,4,1285.76,27000.96,2/23/2019,18:45,Credit card,25715.2,4.761904762,1285.76,8.3
+360-39-5055,East,Jaipur,Member,Male,Sports and travel,3912.8,5,978.2,20542.2,3/9/2019,10:17,Cash,19564.0,4.761904762,978.2,6.6
+730-50-9884,South,Ahmedabad,Normal,Female,Sports and travel,6644.8,7,2325.68,48839.28,3/5/2019,14:31,Ewallet,46513.6,4.761904762,2325.68,4.0
+362-58-8315,North,Bangalore,Normal,Male,Fashion accessories,6121.6,5,1530.4,32138.4,3/25/2019,10:23,Cash,30608.0,4.761904762,1530.4,9.9
+633-44-8566,South,Chennai,Member,Male,Food and beverages,3950.4,7,1382.64,29035.44,3/27/2019,20:35,Credit card,27652.8,4.761904762,1382.64,7.3
+504-35-8843,West,Mumbai,Normal,Male,Sports and travel,3397.6,1,169.88,3567.48,1/2/2019,16:57,Cash,3397.6,4.761904762,169.88,5.7
+318-68-5053,South,Bangalore,Normal,Female,Health and beauty,6159.2,6,1847.76,38802.96,2/27/2019,17:55,Cash,36955.2,4.761904762,1847.76,6.1
+565-80-5980,West,Kolkata,Member,Female,Home and lifestyle,3790.4,4,758.08,15919.68,1/23/2019,10:25,Cash,15161.6,4.761904762,758.08,7.1
+225-32-0908,North,Pune,Normal,Female,Sports and travel,3588.8,10,1794.4,37682.4,1/26/2019,19:54,Ewallet,35888.0,4.761904762,1794.4,8.2
+873-51-0671,South,Delhi,Member,Female,Sports and travel,1758.4,7,615.44,12924.24,1/10/2019,16:42,Ewallet,12308.8,4.761904762,615.44,5.1
+152-08-9985,South,Hyderabad,Member,Male,Health and beauty,5148.8,9,2316.96,48656.16,3/12/2019,12:09,Credit card,46339.2,4.761904762,2316.96,8.6
+512-91-0811,West,Delhi,Normal,Male,Health and beauty,7180.0,1,359.0,7539.0,2/6/2019,20:05,Credit card,7180.0,4.761904762,359.0,6.6
+594-34-4444,South,Pune,Normal,Male,Electronic accessories,7772.8,1,388.64,8161.44,3/8/2019,20:38,Ewallet,7772.8,4.761904762,388.64,7.2
+766-85-7061,North,Kolkata,Normal,Male,Health and beauty,7029.6,10,3514.8,73810.8,3/29/2019,10:25,Ewallet,70296.0,4.761904762,3514.8,5.1
+871-39-9221,North,Hyderabad,Normal,Female,Electronic accessories,996.0,6,298.8,6274.8,2/9/2019,13:11,Cash,5976.0,4.761904762,298.8,4.1
+865-92-6136,West,Delhi,Normal,Male,Food and beverages,4220.0,3,633.0,13293.0,3/23/2019,10:16,Ewallet,12660.0,4.761904762,633.0,9.3
+733-01-9107,West,Bangalore,Normal,Male,Home and lifestyle,6616.0,6,1984.8,41680.8,3/5/2019,18:14,Cash,39696.0,4.761904762,1984.8,7.4
+163-56-7055,South,Ahmedabad,Member,Male,Fashion accessories,3896.8,1,194.84,4091.64,3/26/2019,19:20,Cash,3896.8,4.761904762,194.84,4.1
+189-98-2939,West,Jaipur,Normal,Male,Fashion accessories,6284.0,9,2827.8,59383.8,3/1/2019,13:22,Cash,56556.0,4.761904762,2827.8,7.2
+551-21-3069,South,Lucknow,Normal,Female,Electronic accessories,1845.6,9,830.52,17440.92,2/1/2019,11:27,Cash,16610.4,4.761904762,830.52,4.9
+212-62-1842,West,Hyderabad,Normal,Male,Food and beverages,4660.8,6,1398.24,29363.04,3/28/2019,16:44,Cash,27964.8,4.761904762,1398.24,9.9
+716-39-1409,West,Pune,Normal,Male,Health and beauty,2428.0,7,849.8,17845.8,3/19/2019,18:19,Cash,16996.0,4.761904762,849.8,8.0
+704-48-3927,North,Jaipur,Member,Male,Electronic accessories,7093.6,10,3546.8,74482.8,1/12/2019,14:50,Ewallet,70936.0,4.761904762,3546.8,7.3
+628-34-3388,North,Hyderabad,Normal,Male,Fashion accessories,2190.4,6,657.12,13799.52,1/5/2019,20:54,Credit card,13142.4,4.761904762,657.12,7.9
+630-74-5166,South,Pune,Normal,Male,Sports and travel,4970.4,6,1491.12,31313.52,3/22/2019,20:19,Cash,29822.4,4.761904762,1491.12,7.4
+588-01-7461,East,Hyderabad,Normal,Female,Food and beverages,2718.4,9,1223.28,25688.88,3/24/2019,10:43,Cash,24465.6,4.761904762,1223.28,4.2
+861-77-0145,West,Bangalore,Member,Male,Electronic accessories,6557.6,10,3278.8,68854.8,3/3/2019,14:30,Cash,65576.0,4.761904762,3278.8,9.2
+479-26-8945,North,Bangalore,Member,Female,Sports and travel,1319.2,2,131.92,2770.32,2/5/2019,11:32,Ewallet,2638.4,4.761904762,131.92,4.6
+210-67-5886,East,Jaipur,Member,Female,Health and beauty,7856.8,3,1178.52,24748.92,2/5/2019,10:41,Credit card,23570.4,4.761904762,1178.52,7.8
+227-78-1148,North,Jaipur,Normal,Female,Fashion accessories,5827.2,7,2039.52,42829.92,2/15/2019,12:44,Cash,40790.4,4.761904762,2039.52,8.4
+645-44-1170,North,Bangalore,Member,Male,Home and lifestyle,4645.6,9,2090.52,43900.92,1/19/2019,20:07,Ewallet,41810.4,4.761904762,2090.52,4.3
+237-01-6122,North,Delhi,Member,Female,Home and lifestyle,6463.2,9,2908.44,61077.24,2/1/2019,20:31,Credit card,58168.8,4.761904762,2908.44,9.5
+225-98-1496,East,Bangalore,Normal,Female,Fashion accessories,2161.6,3,324.24,6809.04,3/2/2019,13:01,Credit card,6484.8,4.761904762,324.24,7.1
+291-32-1427,South,Mumbai,Member,Male,Fashion accessories,1755.2,5,438.8,9214.8,3/5/2019,12:29,Ewallet,8776.0,4.761904762,438.8,5.3
+659-65-8956,West,Bangalore,Member,Male,Fashion accessories,4108.8,1,205.44,4314.24,1/16/2019,15:26,Ewallet,4108.8,4.761904762,205.44,5.2
+642-32-2990,North,Bangalore,Normal,Female,Food and beverages,876.8,10,438.4,9206.4,2/2/2019,20:48,Ewallet,8768.0,4.761904762,438.4,6.0
+378-24-2715,East,Ahmedabad,Normal,Male,Home and lifestyle,4275.2,2,427.52,8977.92,1/20/2019,20:38,Ewallet,8550.4,4.761904762,427.52,4.1
+638-60-7125,North,Mumbai,Normal,Female,Electronic accessories,7964.8,8,3185.92,66904.32,2/14/2019,17:03,Credit card,63718.4,4.761904762,3185.92,5.2
+659-36-1684,West,Pune,Member,Male,Sports and travel,4569.6,7,1599.36,33586.56,1/12/2019,12:02,Credit card,31987.2,4.761904762,1599.36,6.5
+219-22-9386,West,Jaipur,Member,Male,Sports and travel,7996.8,9,3598.56,75569.76,3/9/2019,17:26,Credit card,71971.2,4.761904762,3598.56,4.2
+336-78-2147,South,Delhi,Member,Male,Home and lifestyle,5112.8,8,2045.12,42947.52,3/13/2019,19:52,Credit card,40902.4,4.761904762,2045.12,4.6
+268-27-6179,East,Jaipur,Member,Female,Fashion accessories,4517.6,8,1807.04,37947.84,3/9/2019,14:57,Ewallet,36140.8,4.761904762,1807.04,7.3
+668-90-8900,West,Ahmedabad,Normal,Female,Home and lifestyle,7495.2,7,2623.32,55089.72,3/10/2019,18:44,Credit card,52466.4,4.761904762,2623.32,4.5
+870-54-3162,East,Ahmedabad,Normal,Female,Sports and travel,2580.0,5,645.0,13545.0,1/27/2019,13:26,Cash,12900.0,4.761904762,645.0,9.0
+189-08-9157,East,Hyderabad,Normal,Female,Fashion accessories,2538.4,9,1142.28,23987.88,1/8/2019,16:17,Credit card,22845.6,4.761904762,1142.28,5.9
+663-86-9076,East,Jaipur,Member,Female,Food and beverages,5483.2,8,2193.28,46058.88,1/8/2019,15:57,Ewallet,43865.6,4.761904762,2193.28,8.5
+549-84-7482,North,Bangalore,Normal,Female,Sports and travel,7222.4,9,3250.08,68251.68,2/8/2019,11:15,Ewallet,65001.6,4.761904762,3250.08,7.2
+191-10-6171,North,Jaipur,Normal,Female,Fashion accessories,3169.6,7,1109.36,23296.56,1/25/2019,13:18,Cash,22187.2,4.761904762,1109.36,7.5
+802-70-5316,West,Ahmedabad,Member,Female,Sports and travel,7370.4,6,2211.12,46433.52,3/6/2019,20:34,Cash,44222.4,4.761904762,2211.12,8.3
+695-51-0018,East,Pune,Normal,Female,Sports and travel,2787.2,4,557.44,11706.24,2/10/2019,18:36,Cash,11148.8,4.761904762,557.44,7.4
+590-83-4591,East,Ahmedabad,Member,Male,Electronic accessories,6996.0,6,2098.8,44074.8,2/17/2019,14:40,Credit card,41976.0,4.761904762,2098.8,8.8
+483-71-1164,West,Chennai,Normal,Female,Health and beauty,6504.0,6,1951.2,40975.2,3/8/2019,16:43,Ewallet,39024.0,4.761904762,1951.2,5.3
+597-78-7908,South,Chennai,Normal,Male,Fashion accessories,7217.6,3,1082.64,22735.44,2/18/2019,19:39,Cash,21652.8,4.761904762,1082.64,6.2
+700-81-1757,North,Kolkata,Normal,Female,Electronic accessories,2104.8,5,526.2,11050.2,1/18/2019,20:59,Credit card,10524.0,4.761904762,526.2,8.8
+354-39-5160,East,Kolkata,Member,Female,Home and lifestyle,2753.6,6,826.08,17347.68,2/18/2019,15:39,Cash,16521.6,4.761904762,826.08,9.8
+241-72-9525,West,Delhi,Normal,Male,Sports and travel,4152.8,10,2076.4,43604.4,2/16/2019,12:21,Cash,41528.0,4.761904762,2076.4,8.2
+575-30-8091,West,Ahmedabad,Normal,Male,Sports and travel,5800.0,8,2320.0,48720.0,3/16/2019,19:25,Ewallet,46400.0,4.761904762,2320.0,9.2
+731-81-9469,West,Chennai,Member,Female,Sports and travel,7184.0,10,3592.0,75432.0,1/23/2019,13:00,Credit card,71840.0,4.761904762,3592.0,5.4
+280-17-4359,East,Bangalore,Member,Male,Health and beauty,7240.0,10,3620.0,76020.0,1/25/2019,13:48,Cash,72400.0,4.761904762,3620.0,8.1
+338-65-2210,East,Delhi,Member,Female,Health and beauty,5488.0,10,2744.0,57624.0,2/5/2019,19:57,Cash,54880.0,4.761904762,2744.0,9.1
+488-25-4221,West,Jaipur,Member,Female,Food and beverages,2432.8,1,121.64,2554.44,2/22/2019,10:36,Credit card,2432.8,4.761904762,121.64,8.4
+239-10-7476,West,Lucknow,Normal,Female,Home and lifestyle,6236.0,6,1870.8,39286.8,1/21/2019,16:37,Ewallet,37416.0,4.761904762,1870.8,8.0
+458-41-1477,East,Jaipur,Normal,Female,Health and beauty,3700.8,6,1110.24,23315.04,3/8/2019,17:11,Credit card,22204.8,4.761904762,1110.24,9.5
+685-64-1609,West,Chennai,Member,Female,Fashion accessories,2411.2,10,1205.6,25317.6,2/10/2019,12:28,Ewallet,24112.0,4.761904762,1205.6,9.2
+568-90-5112,East,Ahmedabad,Normal,Male,Health and beauty,5291.2,4,1058.24,22223.04,3/19/2019,12:46,Credit card,21164.8,4.761904762,1058.24,5.6
+262-47-2794,North,Jaipur,Member,Male,Home and lifestyle,5748.8,8,2299.52,48289.92,3/6/2019,15:07,Credit card,45990.4,4.761904762,2299.52,6.2
+238-49-0436,South,Jaipur,Normal,Male,Health and beauty,2596.8,8,1038.72,21813.12,3/27/2019,13:48,Credit card,20774.4,4.761904762,1038.72,4.9
+608-96-3517,West,Jaipur,Member,Female,Fashion accessories,7323.2,4,1464.64,30757.44,3/23/2019,19:20,Credit card,29292.8,4.761904762,1464.64,4.8
+584-86-7256,North,Bangalore,Member,Male,Sports and travel,2764.8,7,967.68,20321.28,3/11/2019,16:07,Credit card,19353.6,4.761904762,967.68,7.3
+746-94-0204,North,Hyderabad,Normal,Male,Fashion accessories,6659.2,9,2996.64,62929.44,1/29/2019,11:56,Credit card,59932.8,4.761904762,2996.64,7.4
+214-17-6927,East,Jaipur,Normal,Female,Food and beverages,1318.4,6,395.52,8305.92,2/7/2019,18:23,Ewallet,7910.4,4.761904762,395.52,9.9
+400-89-4171,North,Hyderabad,Normal,Female,Sports and travel,6477.6,8,2591.04,54411.84,1/28/2019,13:05,Cash,51820.8,4.761904762,2591.04,9.3
+782-95-9291,East,Mumbai,Member,Male,Food and beverages,7383.2,5,1845.8,38761.8,2/20/2019,15:55,Credit card,36916.0,4.761904762,1845.8,9.0
+279-74-2924,East,Lucknow,Member,Male,Electronic accessories,5773.6,1,288.68,6062.28,1/4/2019,19:40,Cash,5773.6,4.761904762,288.68,6.1
+307-85-2293,East,Bangalore,Normal,Male,Home and lifestyle,4022.4,5,1005.6,21117.6,3/7/2019,13:58,Ewallet,20112.0,4.761904762,1005.6,9.7
+743-04-1105,North,Pune,Member,Male,Health and beauty,7777.6,9,3499.92,73498.32,3/30/2019,14:43,Ewallet,69998.4,4.761904762,3499.92,6.0
+423-57-2993,West,Pune,Normal,Male,Sports and travel,7471.2,6,2241.36,47068.56,3/27/2019,19:18,Ewallet,44827.2,4.761904762,2241.36,10.0
+894-41-5205,East,Jaipur,Normal,Female,Food and beverages,3454.4,8,1381.76,29016.96,1/19/2019,19:39,Credit card,27635.2,4.761904762,1381.76,8.3
+275-28-0149,North,Ahmedabad,Normal,Male,Sports and travel,5095.2,1,254.76,5349.96,2/25/2019,16:21,Cash,5095.2,4.761904762,254.76,6.0
+101-17-6199,North,Pune,Normal,Male,Food and beverages,3663.2,7,1282.12,26924.52,3/13/2019,19:44,Credit card,25642.4,4.761904762,1282.12,7.0
+423-80-0988,West,Kolkata,Normal,Male,Sports and travel,6112.0,2,611.2,12835.2,1/30/2019,19:42,Ewallet,12224.0,4.761904762,611.2,6.5
+548-46-9322,East,Delhi,Normal,Male,Food and beverages,3192.0,10,1596.0,33516.0,2/20/2019,15:24,Credit card,31920.0,4.761904762,1596.0,5.9
+505-02-0892,East,Delhi,Member,Male,Health and beauty,3405.6,8,1362.24,28607.04,2/25/2019,14:12,Ewallet,27244.8,4.761904762,1362.24,5.6
+234-65-2137,West,Bangalore,Normal,Male,Home and lifestyle,7646.4,10,3823.2,80287.2,1/16/2019,13:32,Cash,76464.0,4.761904762,3823.2,4.8
+687-47-8271,East,Kolkata,Normal,Male,Fashion accessories,7918.4,10,3959.2,83143.2,2/8/2019,16:20,Credit card,79184.0,4.761904762,3959.2,8.7
+796-32-9050,East,Bangalore,Normal,Male,Food and beverages,4102.4,6,1230.72,25845.12,1/19/2019,16:31,Cash,24614.4,4.761904762,1230.72,6.5
+105-31-1824,South,Pune,Member,Male,Sports and travel,5561.6,7,1946.56,40877.76,2/1/2019,15:10,Credit card,38931.2,4.761904762,1946.56,8.5
+249-42-3782,West,Delhi,Normal,Male,Health and beauty,5600.8,5,1400.2,29404.2,1/3/2019,11:36,Ewallet,28004.0,4.761904762,1400.2,5.5
+316-55-4634,West,Lucknow,Member,Male,Food and beverages,6404.0,5,1601.0,33621.0,1/26/2019,12:45,Credit card,32020.0,4.761904762,1601.0,9.4
+733-33-4967,South,Kolkata,Normal,Male,Electronic accessories,1668.0,8,667.2,14011.2,3/3/2019,19:17,Cash,13344.0,4.761904762,667.2,6.3
+608-27-6295,South,Jaipur,Member,Male,Electronic accessories,4231.2,6,1269.36,26656.56,1/19/2019,17:34,Credit card,25387.2,4.761904762,1269.36,9.8
+414-12-7047,North,Ahmedabad,Normal,Male,Food and beverages,1583.2,8,633.28,13298.88,1/18/2019,12:04,Ewallet,12665.6,4.761904762,633.28,8.7
+827-26-2100,North,Jaipur,Member,Male,Home and lifestyle,2707.2,9,1218.24,25583.04,3/21/2019,16:21,Ewallet,24364.8,4.761904762,1218.24,8.8
+175-54-2529,South,Jaipur,Member,Male,Food and beverages,1773.6,8,709.44,14898.24,3/3/2019,17:01,Credit card,14188.8,4.761904762,709.44,9.6
+139-52-2867,East,Pune,Normal,Female,Fashion accessories,1800.8,7,630.28,13235.88,2/13/2019,10:50,Credit card,12605.6,4.761904762,630.28,4.8
+407-63-8975,South,Bangalore,Normal,Male,Food and beverages,5910.4,6,1773.12,37235.52,3/23/2019,19:16,Ewallet,35462.4,4.761904762,1773.12,4.4
+342-65-4817,North,Kolkata,Member,Male,Health and beauty,6944.0,3,1041.6,21873.6,1/28/2019,16:47,Ewallet,20832.0,4.761904762,1041.6,9.9
+130-98-8941,South,Chennai,Normal,Male,Fashion accessories,5140.8,7,1799.28,37784.88,2/9/2019,10:00,Cash,35985.6,4.761904762,1799.28,5.7
+434-83-9547,West,Bangalore,Member,Male,Food and beverages,3077.6,8,1231.04,25851.84,1/23/2019,11:51,Cash,24620.8,4.761904762,1231.04,7.7
+851-28-6367,East,Pune,Member,Male,Sports and travel,1240.0,10,620.0,13020.0,3/23/2019,10:55,Ewallet,12400.0,4.761904762,620.0,8.0
+824-88-3614,East,Lucknow,Normal,Male,Health and beauty,2744.8,8,1097.92,23056.32,1/25/2019,15:00,Ewallet,21958.4,4.761904762,1097.92,5.7
+586-25-0848,East,Pune,Normal,Female,Sports and travel,987.2,7,345.52,7255.92,3/4/2019,11:19,Credit card,6910.4,4.761904762,345.52,6.7
+895-66-0685,North,Pune,Member,Male,Food and beverages,1446.4,3,216.96,4556.16,3/5/2019,19:46,Ewallet,4339.2,4.761904762,216.96,8.0
+305-14-0245,East,Lucknow,Member,Female,Home and lifestyle,7559.2,8,3023.68,63497.28,3/3/2019,19:00,Ewallet,60473.6,4.761904762,3023.68,7.5
+732-04-5373,East,Bangalore,Member,Male,Home and lifestyle,3717.6,4,743.52,15613.92,2/8/2019,10:53,Cash,14870.4,4.761904762,743.52,7.0
+400-60-7251,North,Kolkata,Normal,Male,Home and lifestyle,5925.6,1,296.28,6221.88,2/10/2019,12:50,Ewallet,5925.6,4.761904762,296.28,9.9
+593-65-1552,West,Hyderabad,Normal,Female,Home and lifestyle,5584.8,4,1116.96,23456.16,1/28/2019,20:50,Credit card,22339.2,4.761904762,1116.96,5.9
+284-34-9626,West,Lucknow,Normal,Female,Home and lifestyle,6163.2,3,924.48,19414.08,2/11/2019,10:39,Credit card,18489.6,4.761904762,924.48,7.2
+437-58-8131,East,Hyderabad,Normal,Female,Fashion accessories,5881.6,2,588.16,12351.36,1/15/2019,13:41,Ewallet,11763.2,4.761904762,588.16,4.6
+286-43-6208,West,Jaipur,Normal,Female,Food and beverages,7024.0,9,3160.8,66376.8,3/16/2019,19:08,Cash,63216.0,4.761904762,3160.8,9.2
+641-43-2399,South,Bangalore,Normal,Male,Home and lifestyle,2044.0,4,408.8,8584.8,1/26/2019,20:23,Ewallet,8176.0,4.761904762,408.8,5.7
+831-07-6050,East,Pune,Normal,Male,Electronic accessories,2616.8,5,654.2,13738.2,3/19/2019,11:30,Credit card,13084.0,4.761904762,654.2,9.9
+556-86-3144,North,Bangalore,Member,Female,Fashion accessories,5943.2,1,297.16,6240.36,1/13/2019,19:30,Cash,5943.2,4.761904762,297.16,5.0
+848-24-9445,East,Ahmedabad,Member,Male,Health and beauty,3496.0,2,349.6,7341.6,3/26/2019,18:03,Cash,6992.0,4.761904762,349.6,4.9
+856-22-8149,East,Ahmedabad,Normal,Female,Home and lifestyle,2023.2,1,101.16,2124.36,3/23/2019,10:13,Ewallet,2023.2,4.761904762,101.16,6.1
+699-01-4164,West,Lucknow,Normal,Male,Health and beauty,3320.0,4,664.0,13944.0,3/12/2019,19:58,Credit card,13280.0,4.761904762,664.0,8.2
+420-11-4919,West,Mumbai,Member,Female,Food and beverages,5711.2,5,1427.8,29983.8,2/17/2019,19:57,Credit card,28556.0,4.761904762,1427.8,5.5
+606-80-4905,South,Lucknow,Member,Female,Sports and travel,1532.0,6,459.6,9651.6,1/29/2019,10:01,Credit card,9192.0,4.761904762,459.6,6.8
+542-41-0513,East,Hyderabad,Member,Female,Electronic accessories,4599.2,4,919.84,19316.64,3/15/2019,11:57,Cash,18396.8,4.761904762,919.84,6.6
+426-39-2418,West,Hyderabad,Normal,Male,Electronic accessories,4912.8,7,1719.48,36109.08,1/14/2019,10:02,Cash,34389.6,4.761904762,1719.48,9.8
+875-46-5808,East,Chennai,Member,Male,Health and beauty,2072.0,10,1036.0,21756.0,2/6/2019,14:51,Ewallet,20720.0,4.761904762,1036.0,8.7
+394-43-4238,South,Bangalore,Member,Male,Home and lifestyle,1421.6,5,355.4,7463.4,2/15/2019,12:42,Credit card,7108.0,4.761904762,355.4,5.4
+749-24-1565,East,Hyderabad,Normal,Female,Health and beauty,1842.4,9,829.08,17410.68,1/3/2019,12:02,Ewallet,16581.6,4.761904762,829.08,7.9
+672-51-8681,West,Pune,Member,Female,Electronic accessories,5332.0,9,2399.4,50387.4,1/4/2019,18:19,Credit card,47988.0,4.761904762,2399.4,9.7
+263-87-5680,South,Kolkata,Member,Female,Home and lifestyle,2282.4,10,1141.2,23965.2,3/18/2019,17:38,Ewallet,22824.0,4.761904762,1141.2,7.8
+573-58-9734,West,Bangalore,Normal,Female,Fashion accessories,2429.6,3,364.44,7653.24,3/28/2019,13:41,Ewallet,7288.8,4.761904762,364.44,5.1
+817-69-8206,East,Bangalore,Normal,Female,Electronic accessories,7978.4,9,3590.28,75395.88,3/2/2019,19:42,Credit card,71805.6,4.761904762,3590.28,6.5
+888-02-0338,South,Bangalore,Normal,Male,Electronic accessories,2098.4,9,944.28,19829.88,1/25/2019,20:24,Ewallet,18885.6,4.761904762,944.28,5.9
+677-11-0152,North,Mumbai,Normal,Female,Food and beverages,7460.8,9,3357.36,70504.56,1/16/2019,18:08,Cash,67147.2,4.761904762,3357.36,8.8
+142-63-6033,North,Delhi,Normal,Male,Home and lifestyle,7388.8,5,1847.2,38791.2,3/20/2019,19:17,Ewallet,36944.0,4.761904762,1847.2,4.9
+656-16-1063,West,Bangalore,Normal,Male,Sports and travel,3713.6,3,557.04,11697.84,1/4/2019,13:24,Credit card,11140.8,4.761904762,557.04,4.4
+891-58-8335,West,Delhi,Member,Female,Sports and travel,2368.8,7,829.08,17410.68,3/11/2019,15:53,Cash,16581.6,4.761904762,829.08,6.5
+802-43-8934,West,Mumbai,Normal,Male,Home and lifestyle,1462.4,1,73.12,1535.52,3/22/2019,15:05,Credit card,1462.4,4.761904762,73.12,8.3
+560-30-5617,North,Jaipur,Normal,Female,Sports and travel,1981.6,5,495.4,10403.4,3/24/2019,18:27,Cash,9908.0,4.761904762,495.4,8.5
+319-74-2561,West,Chennai,Member,Female,Electronic accessories,7571.2,3,1135.68,23849.28,2/21/2019,16:55,Cash,22713.6,4.761904762,1135.68,5.5
+549-03-9315,South,Mumbai,Normal,Male,Fashion accessories,7589.6,8,3035.84,63752.64,2/12/2019,12:58,Ewallet,60716.8,4.761904762,3035.84,8.7
+790-29-1172,East,Delhi,Normal,Female,Food and beverages,4587.2,3,688.08,14449.68,3/10/2019,18:59,Credit card,13761.6,4.761904762,688.08,7.9
+239-36-3640,West,Bangalore,Normal,Male,Electronic accessories,3628.0,6,1088.4,22856.4,1/31/2019,13:44,Ewallet,21768.0,4.761904762,1088.4,6.1
+468-01-2051,South,Kolkata,Normal,Male,Food and beverages,4966.4,7,1738.24,36503.04,3/6/2019,13:46,Ewallet,34764.8,4.761904762,1738.24,5.4
+389-25-3394,North,Mumbai,Normal,Male,Electronic accessories,944.8,5,236.2,4960.2,2/17/2019,18:06,Cash,4724.0,4.761904762,236.2,9.4
+279-62-1445,South,Chennai,Member,Female,Fashion accessories,1003.2,1,50.16,1053.36,2/21/2019,12:38,Cash,1003.2,4.761904762,50.16,8.2
+213-72-6612,South,Pune,Normal,Male,Food and beverages,3460.0,2,346.0,7266.0,3/20/2019,15:56,Cash,6920.0,4.761904762,346.0,6.2
+746-68-6593,East,Ahmedabad,Member,Female,Sports and travel,6972.8,2,697.28,14642.88,1/11/2019,14:29,Credit card,13945.6,4.761904762,697.28,9.7
+836-82-5858,North,Jaipur,Member,Male,Health and beauty,5549.6,9,2497.32,52443.72,1/26/2019,19:14,Ewallet,49946.4,4.761904762,2497.32,4.0
+583-72-1480,South,Pune,Member,Male,Electronic accessories,2964.8,4,592.96,12452.16,1/31/2019,16:24,Ewallet,11859.2,4.761904762,592.96,9.7
+466-61-5506,West,Kolkata,Member,Female,Electronic accessories,7256.0,6,2176.8,45712.8,2/26/2019,10:52,Cash,43536.0,4.761904762,2176.8,5.3
+721-86-6247,South,Kolkata,Normal,Female,Home and lifestyle,5073.6,8,2029.44,42618.24,3/11/2019,12:55,Ewallet,40588.8,4.761904762,2029.44,7.4
+289-65-5721,East,Hyderabad,Normal,Female,Fashion accessories,6509.6,2,650.96,13670.16,1/26/2019,19:28,Cash,13019.2,4.761904762,650.96,6.5
+545-46-3100,South,Jaipur,Member,Female,Electronic accessories,847.2,3,127.08,2668.68,3/12/2019,13:52,Credit card,2541.6,4.761904762,127.08,8.7
+418-02-5978,North,Lucknow,Normal,Female,Health and beauty,6727.2,9,3027.24,63572.04,2/11/2019,10:54,Cash,60544.8,4.761904762,3027.24,8.0
+269-04-5750,South,Lucknow,Member,Male,Fashion accessories,5905.6,4,1181.12,24803.52,2/21/2019,18:31,Cash,23622.4,4.761904762,1181.12,6.7
+157-13-5295,West,Chennai,Member,Male,Health and beauty,4155.2,10,2077.6,43629.6,3/9/2019,18:24,Ewallet,41552.0,4.761904762,2077.6,6.5
+645-78-8093,North,Kolkata,Normal,Female,Sports and travel,7451.2,2,745.12,15647.52,1/20/2019,18:09,Ewallet,14902.4,4.761904762,745.12,4.1
+211-30-9270,North,Delhi,Normal,Male,Health and beauty,1392.8,5,348.2,7312.2,1/28/2019,15:16,Credit card,6964.0,4.761904762,348.2,4.9
+755-12-3214,West,Delhi,Member,Female,Fashion accessories,3537.6,5,884.4,18572.4,3/5/2019,17:07,Credit card,17688.0,4.761904762,884.4,8.6
+346-84-3103,South,Ahmedabad,Member,Female,Electronic accessories,1057.6,5,264.4,5552.4,3/2/2019,19:26,Cash,5288.0,4.761904762,264.4,4.3
+478-06-7835,East,Delhi,Normal,Male,Fashion accessories,7175.2,1,358.76,7533.96,1/11/2019,11:20,Ewallet,7175.2,4.761904762,358.76,4.9
+540-11-4336,East,Chennai,Normal,Male,Food and beverages,1995.2,9,897.84,18854.64,1/11/2019,16:49,Credit card,17956.8,4.761904762,897.84,5.6
+448-81-5016,East,Ahmedabad,Normal,Male,Health and beauty,4781.6,2,478.16,10041.36,3/11/2019,12:01,Credit card,9563.2,4.761904762,478.16,5.8
+142-72-4741,West,Kolkata,Member,Male,Fashion accessories,7456.0,2,745.6,15657.6,2/28/2019,18:37,Credit card,14912.0,4.761904762,745.6,6.0
+217-58-1179,West,Lucknow,Member,Male,Home and lifestyle,5012.0,4,1002.4,21050.4,1/5/2019,11:25,Cash,20048.0,4.761904762,1002.4,4.2
+376-02-8238,South,Delhi,Normal,Male,Home and lifestyle,7509.6,8,3003.84,63080.64,2/2/2019,18:42,Credit card,60076.8,4.761904762,3003.84,8.3
+530-90-9855,East,Jaipur,Member,Male,Home and lifestyle,3807.2,8,1522.88,31980.48,1/1/2019,14:47,Cash,30457.6,4.761904762,1522.88,5.7
+866-05-7563,West,Delhi,Member,Female,Electronic accessories,6512.0,3,976.8,20512.8,2/9/2019,19:43,Cash,19536.0,4.761904762,976.8,4.8
+604-70-6476,East,Chennai,Member,Male,Fashion accessories,1435.2,5,358.8,7534.8,1/23/2019,14:04,Ewallet,7176.0,4.761904762,358.8,6.8
+799-71-1548,South,Delhi,Member,Male,Electronic accessories,6217.6,4,1243.52,26113.92,1/7/2019,16:11,Credit card,24870.4,4.761904762,1243.52,8.8
+785-13-7708,North,Hyderabad,Normal,Male,Food and beverages,5844.8,7,2045.68,42959.28,1/14/2019,19:06,Credit card,40913.6,4.761904762,2045.68,4.2
+845-51-0542,North,Chennai,Member,Male,Food and beverages,3724.0,9,1675.8,35191.8,2/2/2019,15:34,Ewallet,33516.0,4.761904762,1675.8,6.4
+662-47-5456,North,Bangalore,Member,Male,Fashion accessories,2815.2,10,1407.6,29559.6,3/17/2019,19:06,Credit card,28152.0,4.761904762,1407.6,8.4
+883-17-4236,West,Bangalore,Normal,Female,Sports and travel,1151.2,2,115.12,2417.52,3/2/2019,19:44,Credit card,2302.4,4.761904762,115.12,7.2
+290-68-2984,South,Mumbai,Normal,Male,Home and lifestyle,1900.0,4,380.0,7980.0,3/16/2019,11:22,Cash,7600.0,4.761904762,380.0,5.2
+704-11-6354,North,Lucknow,Member,Male,Home and lifestyle,4712.0,8,1884.8,39580.8,1/6/2019,11:23,Cash,37696.0,4.761904762,1884.8,8.9
+110-48-7033,East,Kolkata,Member,Male,Fashion accessories,2609.6,4,521.92,10960.32,1/29/2019,14:12,Cash,10438.4,4.761904762,521.92,9.0
+366-93-0948,South,Lucknow,Member,Male,Electronic accessories,5308.0,1,265.4,5573.4,1/31/2019,10:46,Credit card,5308.0,4.761904762,265.4,9.7
+729-09-9681,West,Delhi,Member,Male,Home and lifestyle,2072.8,6,621.84,13058.64,2/5/2019,10:16,Ewallet,12436.8,4.761904762,621.84,8.7
+151-16-1484,West,Ahmedabad,Member,Male,Electronic accessories,2580.0,4,516.0,10836.0,2/13/2019,12:38,Ewallet,10320.0,4.761904762,516.0,6.5
+380-94-4661,West,Hyderabad,Member,Male,Electronic accessories,5275.2,4,1055.04,22155.84,2/7/2019,13:05,Credit card,21100.8,4.761904762,1055.04,6.9
+850-41-9669,South,Lucknow,Normal,Female,Electronic accessories,6004.8,9,2702.16,56745.36,3/19/2019,13:25,Ewallet,54043.2,4.761904762,2702.16,6.2
+821-07-3596,West,Delhi,Normal,Female,Fashion accessories,1316.0,4,263.2,5527.2,3/7/2019,14:53,Ewallet,5264.0,4.761904762,263.2,5.6
+655-85-5130,North,Pune,Member,Female,Fashion accessories,3064.0,4,612.8,12868.8,3/13/2019,19:22,Cash,12256.0,4.761904762,612.8,5.7
+447-15-7839,East,Mumbai,Member,Female,Sports and travel,1779.2,10,889.6,18681.6,2/9/2019,11:00,Cash,17792.0,4.761904762,889.6,4.2
+154-74-7179,East,Chennai,Normal,Male,Sports and travel,4356.0,1,217.8,4573.8,2/26/2019,19:24,Ewallet,4356.0,4.761904762,217.8,7.9
+253-12-6086,South,Pune,Member,Female,Sports and travel,7872.0,7,2755.2,57859.2,3/12/2019,12:43,Credit card,55104.0,4.761904762,2755.2,8.7
+808-65-0703,South,Bangalore,Normal,Male,Home and lifestyle,2837.6,4,567.52,11917.92,3/14/2019,17:22,Credit card,11350.4,4.761904762,567.52,6.9
+571-94-0759,West,Mumbai,Member,Female,Food and beverages,5968.0,10,2984.0,62664.0,1/8/2019,20:55,Cash,59680.0,4.761904762,2984.0,9.5
+144-51-6085,South,Delhi,Member,Male,Home and lifestyle,5659.2,4,1131.84,23768.64,1/5/2019,16:05,Credit card,22636.8,4.761904762,1131.84,4.4
+731-14-2199,South,Hyderabad,Member,Female,Home and lifestyle,2843.2,10,1421.6,29853.6,1/4/2019,13:34,Ewallet,28432.0,4.761904762,1421.6,7.0
+783-09-1637,East,Jaipur,Normal,Female,Sports and travel,5394.4,5,1348.6,28320.6,3/6/2019,18:13,Ewallet,26972.0,4.761904762,1348.6,6.3
+687-15-1097,West,Pune,Member,Female,Health and beauty,1689.6,2,168.96,3548.16,1/3/2019,19:17,Cash,3379.2,4.761904762,168.96,9.7
+126-54-1082,South,Delhi,Member,Female,Home and lifestyle,1723.2,9,775.44,16284.24,1/7/2019,11:44,Credit card,15508.8,4.761904762,775.44,8.8
+633-91-1052,South,Jaipur,Normal,Female,Home and lifestyle,962.4,2,96.24,2021.04,1/27/2019,15:51,Cash,1924.8,4.761904762,96.24,5.1
+477-24-6490,North,Mumbai,Normal,Female,Health and beauty,7976.8,6,2393.04,50253.84,2/26/2019,16:52,Ewallet,47860.8,4.761904762,2393.04,7.9
+566-19-5475,West,Delhi,Normal,Male,Fashion accessories,3837.6,7,1343.16,28206.36,1/7/2019,20:52,Cash,26863.2,4.761904762,1343.16,6.2
+526-86-8552,West,Chennai,Member,Female,Home and lifestyle,1745.6,10,872.8,18328.8,1/7/2019,17:36,Cash,17456.0,4.761904762,872.8,7.1
+376-56-3573,North,Hyderabad,Normal,Female,Fashion accessories,7633.6,4,1526.72,32061.12,2/2/2019,13:23,Ewallet,30534.4,4.761904762,1526.72,6.4
+537-72-0426,North,Kolkata,Member,Male,Fashion accessories,5679.2,10,2839.6,59631.6,3/20/2019,16:28,Cash,56792.0,4.761904762,2839.6,5.7
+828-61-5674,East,Mumbai,Member,Male,Sports and travel,3521.6,10,1760.8,36976.8,3/20/2019,19:57,Credit card,35216.0,4.761904762,1760.8,9.6
+136-08-6195,East,Bangalore,Normal,Female,Home and lifestyle,5596.8,8,2238.72,47013.12,2/15/2019,17:01,Credit card,44774.4,4.761904762,2238.72,6.4
+523-38-0215,North,Mumbai,Normal,Male,Home and lifestyle,2960.0,1,148.0,3108.0,3/6/2019,13:29,Credit card,2960.0,4.761904762,148.0,7.9
+490-29-1201,West,Hyderabad,Normal,Female,Sports and travel,1227.2,1,61.36,1288.56,1/6/2019,11:09,Cash,1227.2,4.761904762,61.36,6.5
+667-92-0055,West,Ahmedabad,Member,Male,Health and beauty,7986.4,6,2395.92,50314.32,3/4/2019,15:02,Ewallet,47918.4,4.761904762,2395.92,8.5
+565-17-3836,West,Ahmedabad,Member,Female,Health and beauty,3813.6,4,762.72,16017.12,3/12/2019,14:21,Cash,15254.4,4.761904762,762.72,9.1
+498-41-1961,West,Hyderabad,Normal,Male,Health and beauty,5334.4,5,1333.6,28005.6,2/20/2019,18:01,Cash,26672.0,4.761904762,1333.6,7.6
+593-95-4461,South,Mumbai,Member,Male,Home and lifestyle,5988.8,1,299.44,6288.24,3/24/2019,14:49,Cash,5988.8,4.761904762,299.44,6.9
+226-71-3580,South,Pune,Normal,Female,Sports and travel,1900.0,9,855.0,17955.0,1/31/2019,12:02,Cash,17100.0,4.761904762,855.0,9.5
+283-79-9594,East,Mumbai,Normal,Female,Food and beverages,3880.8,7,1358.28,28523.88,1/25/2019,13:30,Credit card,27165.6,4.761904762,1358.28,5.2
+430-60-3493,East,Hyderabad,Member,Female,Home and lifestyle,7590.4,7,2656.64,55789.44,2/3/2019,14:38,Cash,53132.8,4.761904762,2656.64,4.2
+139-20-0155,South,Chennai,Member,Male,Electronic accessories,3224.0,10,1612.0,33852.0,1/24/2019,17:37,Credit card,32240.0,4.761904762,1612.0,7.0
+558-80-4082,North,Bangalore,Normal,Male,Electronic accessories,2228.0,7,779.8,16375.8,3/14/2019,17:20,Ewallet,15596.0,4.761904762,779.8,6.0
+278-97-7759,West,Hyderabad,Member,Female,Electronic accessories,4998.4,1,249.92,5248.32,2/18/2019,20:29,Cash,4998.4,4.761904762,249.92,4.7
+316-68-6352,West,Delhi,Member,Female,Food and beverages,2908.8,2,290.88,6108.48,1/21/2019,10:00,Cash,5817.6,4.761904762,290.88,7.1
+585-03-5943,South,Ahmedabad,Normal,Male,Health and beauty,1448.8,10,724.4,15212.4,3/13/2019,11:46,Ewallet,14488.0,4.761904762,724.4,5.9
+211-05-0490,West,Kolkata,Member,Female,Electronic accessories,4153.6,5,1038.4,21806.4,3/3/2019,13:42,Cash,20768.0,4.761904762,1038.4,7.5
+727-75-6477,South,Pune,Normal,Male,Electronic accessories,2307.2,4,461.44,9690.24,3/29/2019,14:44,Cash,9228.8,4.761904762,461.44,6.4
+744-02-5987,West,Lucknow,Member,Male,Home and lifestyle,6270.4,6,1881.12,39503.52,1/10/2019,14:16,Ewallet,37622.4,4.761904762,1881.12,5.8
+307-83-9164,North,Jaipur,Member,Male,Home and lifestyle,4800.8,4,960.16,20163.36,1/25/2019,15:54,Cash,19203.2,4.761904762,960.16,4.5
+779-06-0012,South,Kolkata,Member,Female,Home and lifestyle,7088.8,1,354.44,7443.24,1/19/2019,10:21,Cash,7088.8,4.761904762,354.44,7.7
+446-47-6729,West,Mumbai,Normal,Male,Fashion accessories,7985.6,2,798.56,16769.76,1/2/2019,18:09,Credit card,15971.2,4.761904762,798.56,6.7
+573-10-3877,West,Lucknow,Member,Male,Health and beauty,3120.8,1,156.04,3276.84,3/12/2019,16:46,Credit card,3120.8,4.761904762,156.04,4.7
+735-06-4124,East,Delhi,Normal,Male,Food and beverages,3888.8,1,194.44,4083.24,2/25/2019,15:31,Cash,3888.8,4.761904762,194.44,4.4
+439-54-7422,West,Jaipur,Normal,Female,Electronic accessories,4095.2,4,819.04,17199.84,3/18/2019,17:15,Credit card,16380.8,4.761904762,819.04,4.7
+396-90-2219,East,Lucknow,Normal,Female,Electronic accessories,1196.8,8,478.72,10053.12,2/23/2019,12:29,Cash,9574.4,4.761904762,478.72,8.6
+411-77-0180,North,Lucknow,Member,Male,Electronic accessories,5776.0,7,2021.6,42453.6,3/26/2019,20:14,Ewallet,40432.0,4.761904762,2021.6,4.3
+286-01-5402,West,Jaipur,Normal,Female,Sports and travel,3218.4,7,1126.44,23655.24,3/30/2019,13:22,Cash,22528.8,4.761904762,1126.44,9.6
+803-17-8013,West,Pune,Member,Female,Home and lifestyle,7103.2,8,2841.28,59666.88,2/17/2019,17:09,Cash,56825.6,4.761904762,2841.28,4.1
+512-98-1403,North,Hyderabad,Member,Female,Electronic accessories,2118.4,3,317.76,6672.96,3/21/2019,10:40,Ewallet,6355.2,4.761904762,317.76,4.7
+848-42-2560,North,Delhi,Normal,Female,Fashion accessories,6552.8,2,655.28,13760.88,3/5/2019,17:43,Cash,13105.6,4.761904762,655.28,7.8
+532-59-7201,North,Delhi,Member,Male,Sports and travel,6394.4,6,1918.32,40284.72,1/31/2019,14:04,Cash,38366.4,4.761904762,1918.32,5.5
+181-94-6432,East,Ahmedabad,Member,Male,Fashion accessories,5546.4,2,554.64,11647.44,2/5/2019,19:05,Ewallet,11092.8,4.761904762,554.64,9.7
+870-76-1733,East,Chennai,Member,Female,Food and beverages,1138.4,5,284.6,5976.6,2/1/2019,10:08,Credit card,5692.0,4.761904762,284.6,4.4
+423-64-4619,West,Hyderabad,Member,Female,Health and beauty,1244.0,9,559.8,11755.8,3/7/2019,13:12,Cash,11196.0,4.761904762,559.8,5.0
+227-07-4446,West,Chennai,Member,Female,Electronic accessories,6250.4,10,3125.2,65629.2,2/10/2019,20:51,Cash,62504.0,4.761904762,3125.2,4.4
+174-36-3675,South,Bangalore,Member,Male,Food and beverages,7949.6,2,794.96,16694.16,2/14/2019,17:29,Cash,15899.2,4.761904762,794.96,5.2
+428-83-5800,East,Hyderabad,Member,Female,Food and beverages,1686.4,3,252.96,5312.16,2/9/2019,10:25,Cash,5059.2,4.761904762,252.96,7.3
+603-07-0961,North,Lucknow,Member,Male,Electronic accessories,5983.2,5,1495.8,31411.8,1/10/2019,11:34,Cash,29916.0,4.761904762,1495.8,4.9
+704-20-4138,North,Pune,Member,Female,Health and beauty,2373.6,7,830.76,17445.96,3/11/2019,18:58,Credit card,16615.2,4.761904762,830.76,8.1
+787-15-1757,North,Ahmedabad,Member,Male,Health and beauty,3525.6,4,705.12,14807.52,2/18/2019,16:28,Ewallet,14102.4,4.761904762,705.12,8.4
+649-11-3678,South,Bangalore,Normal,Female,Food and beverages,1834.4,9,825.48,17335.08,2/26/2019,20:26,Cash,16509.6,4.761904762,825.48,5.5
+622-20-1945,North,Pune,Normal,Female,Health and beauty,3153.6,1,157.68,3311.28,1/18/2019,15:08,Cash,3153.6,4.761904762,157.68,8.4
+372-94-8041,North,Delhi,Normal,Male,Health and beauty,1220.8,6,366.24,7691.04,2/15/2019,18:03,Ewallet,7324.8,4.761904762,366.24,9.8
+563-91-7120,West,Bangalore,Normal,Female,Fashion accessories,4941.6,5,1235.4,25943.4,3/8/2019,13:21,Cash,24708.0,4.761904762,1235.4,6.7
+746-54-5508,East,Lucknow,Normal,Male,Home and lifestyle,1721.6,6,516.48,10846.08,1/17/2019,12:48,Credit card,10329.6,4.761904762,516.48,9.4
+276-54-0879,North,Lucknow,Normal,Male,Sports and travel,7819.2,4,1563.84,32840.64,3/12/2019,19:53,Ewallet,31276.8,4.761904762,1563.84,6.4
+815-11-1168,North,Jaipur,Member,Male,Food and beverages,7982.4,5,1995.6,41907.6,3/9/2019,19:09,Cash,39912.0,4.761904762,1995.6,5.4
+719-76-3868,North,Jaipur,Member,Male,Food and beverages,7540.8,4,1508.16,31671.36,3/12/2019,16:30,Cash,30163.2,4.761904762,1508.16,8.6
+730-61-8757,West,Delhi,Member,Male,Health and beauty,4090.4,4,818.08,17179.68,1/25/2019,10:11,Credit card,16361.6,4.761904762,818.08,4.0
+340-66-0321,South,Lucknow,Member,Male,Electronic accessories,2908.8,4,581.76,12216.96,3/25/2019,13:07,Cash,11635.2,4.761904762,581.76,7.6
+868-81-1752,South,Ahmedabad,Normal,Male,Home and lifestyle,1761.6,9,792.72,16647.12,2/7/2019,18:48,Cash,15854.4,4.761904762,792.72,6.8
+634-97-8956,South,Chennai,Normal,Male,Food and beverages,2632.0,3,394.8,8290.8,2/17/2019,17:27,Credit card,7896.0,4.761904762,394.8,9.1
+566-71-1091,North,Mumbai,Normal,Male,Fashion accessories,6161.6,5,1540.4,32348.4,2/3/2019,15:59,Cash,30808.0,4.761904762,1540.4,5.5
+442-48-3607,East,Kolkata,Member,Male,Food and beverages,1878.4,2,187.84,3944.64,3/14/2019,11:21,Credit card,3756.8,4.761904762,187.84,7.9
+835-16-0096,North,Hyderabad,Member,Male,Sports and travel,1176.0,5,294.0,6174.0,3/24/2019,13:48,Ewallet,5880.0,4.761904762,294.0,8.5
+527-09-6272,East,Ahmedabad,Member,Female,Electronic accessories,2276.0,5,569.0,11949.0,3/21/2019,10:17,Credit card,11380.0,4.761904762,569.0,9.1
+898-04-2717,East,Ahmedabad,Normal,Male,Fashion accessories,6112.0,9,2750.4,57758.4,3/19/2019,15:49,Ewallet,55008.0,4.761904762,2750.4,7.5
+692-27-8933,South,Kolkata,Normal,Female,Sports and travel,4636.0,6,1390.8,29206.8,2/24/2019,13:02,Cash,27816.0,4.761904762,1390.8,5.2
+633-09-3463,East,Hyderabad,Normal,Female,Electronic accessories,3812.0,3,571.8,12007.8,3/28/2019,12:58,Credit card,11436.0,4.761904762,571.8,9.5
+374-17-3652,North,Kolkata,Member,Female,Food and beverages,3425.6,9,1541.52,32371.92,2/5/2019,15:26,Credit card,30830.4,4.761904762,1541.52,8.9
+378-07-7001,North,Mumbai,Member,Male,Electronic accessories,3847.2,3,577.08,12118.68,2/10/2019,18:23,Credit card,11541.6,4.761904762,577.08,7.8
+433-75-6987,West,Chennai,Member,Female,Health and beauty,4477.6,7,1567.16,32910.36,3/5/2019,19:06,Ewallet,31343.2,4.761904762,1567.16,8.9
+873-95-4984,North,Delhi,Member,Female,Health and beauty,6152.0,7,2153.2,45217.2,2/15/2019,20:21,Cash,43064.0,4.761904762,2153.2,7.7
+416-13-5917,East,Pune,Normal,Female,Food and beverages,7762.4,5,1940.6,40752.6,1/30/2019,16:24,Ewallet,38812.0,4.761904762,1940.6,9.3
+150-89-8043,East,Lucknow,Normal,Male,Sports and travel,3572.0,3,535.8,11251.8,2/14/2019,15:04,Cash,10716.0,4.761904762,535.8,6.2
+135-84-8019,West,Hyderabad,Normal,Female,Fashion accessories,6234.4,9,2805.48,58915.08,2/27/2019,16:10,Ewallet,56109.6,4.761904762,2805.48,7.6
+441-94-7118,West,Delhi,Member,Male,Electronic accessories,5756.0,1,287.8,6043.8,2/4/2019,12:14,Cash,5756.0,4.761904762,287.8,7.3
+725-96-3778,West,Bangalore,Member,Female,Home and lifestyle,7140.0,8,2856.0,59976.0,1/20/2019,10:13,Cash,57120.0,4.761904762,2856.0,4.7
+531-80-1784,East,Bangalore,Normal,Male,Electronic accessories,2081.6,7,728.56,15299.76,3/28/2019,17:38,Cash,14571.2,4.761904762,728.56,5.1
+400-45-1220,West,Mumbai,Normal,Female,Health and beauty,1080.0,10,540.0,11340.0,2/27/2019,11:06,Credit card,10800.0,4.761904762,540.0,4.8
+860-79-0874,West,Jaipur,Member,Female,Fashion accessories,7944.0,10,3972.0,83412.0,2/15/2019,14:53,Credit card,79440.0,4.761904762,3972.0,6.6
+834-61-8124,South,Chennai,Normal,Male,Electronic accessories,4135.2,7,1447.32,30393.72,1/26/2019,18:22,Cash,28946.4,4.761904762,1447.32,5.5
+115-99-4379,North,Kolkata,Member,Female,Fashion accessories,4378.4,7,1532.44,32181.24,3/14/2019,19:02,Credit card,30648.8,4.761904762,1532.44,8.5
+565-67-6697,North,Ahmedabad,Member,Male,Home and lifestyle,2160.0,9,972.0,20412.0,3/2/2019,14:16,Cash,19440.0,4.761904762,972.0,4.8
+320-49-6392,East,Chennai,Normal,Female,Electronic accessories,2419.2,1,120.96,2540.16,3/4/2019,15:44,Cash,2419.2,4.761904762,120.96,8.4
+889-04-9723,North,Delhi,Member,Female,Food and beverages,7131.2,4,1426.24,29951.04,1/7/2019,12:20,Credit card,28524.8,4.761904762,1426.24,7.8
+632-90-0281,North,Pune,Normal,Female,Fashion accessories,3004.0,10,1502.0,31542.0,3/8/2019,20:01,Credit card,30040.0,4.761904762,1502.0,9.3
+554-42-2417,West,Pune,Normal,Female,Sports and travel,7635.2,10,3817.6,80169.6,1/9/2019,13:45,Cash,76352.0,4.761904762,3817.6,5.2
+453-63-6187,East,Hyderabad,Normal,Male,Electronic accessories,2200.0,3,330.0,6930.0,3/1/2019,15:40,Ewallet,6600.0,4.761904762,330.0,6.5
+578-80-7669,South,Jaipur,Normal,Male,Sports and travel,5997.6,1,299.88,6297.48,3/16/2019,16:58,Cash,5997.6,4.761904762,299.88,5.6
+612-36-5536,West,Mumbai,Member,Male,Food and beverages,6476.8,8,2590.72,54405.12,2/17/2019,11:12,Credit card,51814.4,4.761904762,2590.72,7.4
+605-72-4132,North,Chennai,Normal,Female,Food and beverages,7557.6,8,3023.04,63483.84,2/27/2019,15:12,Cash,60460.8,4.761904762,3023.04,9.1
+471-41-2823,West,Chennai,Normal,Male,Food and beverages,7983.2,2,798.32,16764.72,3/7/2019,20:37,Ewallet,15966.4,4.761904762,798.32,8.0
+462-67-9126,East,Lucknow,Normal,Male,Home and lifestyle,5857.6,6,1757.28,36902.88,1/21/2019,17:44,Cash,35145.6,4.761904762,1757.28,7.2
+272-27-9238,South,Mumbai,Normal,Female,Food and beverages,3299.2,4,659.84,13856.64,2/19/2019,16:23,Cash,13196.8,4.761904762,659.84,7.1
+834-25-9262,North,Chennai,Normal,Female,Fashion accessories,6534.4,4,1306.88,27444.48,1/6/2019,12:12,Cash,26137.6,4.761904762,1306.88,9.1
+122-61-9553,East,Hyderabad,Normal,Female,Electronic accessories,4105.6,9,1847.52,38797.92,3/14/2019,19:33,Cash,36950.4,4.761904762,1847.52,5.6
+468-88-0009,East,Lucknow,Member,Male,Home and lifestyle,5275.2,4,1055.04,22155.84,3/24/2019,10:29,Cash,21100.8,4.761904762,1055.04,6.0
+613-59-9758,East,Hyderabad,Normal,Female,Sports and travel,1148.8,10,574.4,12062.4,1/27/2019,14:28,Cash,11488.0,4.761904762,574.4,5.4
+254-31-0042,East,Pune,Member,Male,Electronic accessories,1720.0,9,774.0,16254.0,3/6/2019,12:46,Credit card,15480.0,4.761904762,774.0,7.8
+201-86-2184,West,Kolkata,Member,Female,Electronic accessories,2100.8,7,735.28,15440.88,2/2/2019,19:40,Cash,14705.6,4.761904762,735.28,9.9
+261-12-8671,North,Mumbai,Normal,Female,Fashion accessories,4876.8,2,487.68,10241.28,1/25/2019,19:39,Credit card,9753.6,4.761904762,487.68,4.9
+730-70-9830,West,Delhi,Normal,Female,Home and lifestyle,5608.8,6,1682.64,35335.44,3/14/2019,17:54,Ewallet,33652.8,4.761904762,1682.64,5.2
+382-25-8917,East,Bangalore,Normal,Male,Fashion accessories,3366.4,6,1009.92,21208.32,1/29/2019,12:25,Cash,20198.4,4.761904762,1009.92,8.9
+422-29-8786,West,Mumbai,Normal,Female,Home and lifestyle,5367.2,5,1341.8,28177.8,1/3/2019,16:47,Credit card,26836.0,4.761904762,1341.8,9.1
+667-23-5919,South,Hyderabad,Member,Female,Fashion accessories,7736.0,5,1934.0,40614.0,1/14/2019,12:52,Ewallet,38680.0,4.761904762,1934.0,7.0
+843-01-4703,West,Hyderabad,Member,Female,Home and lifestyle,2830.4,9,1273.68,26747.28,1/5/2019,19:50,Credit card,25473.6,4.761904762,1273.68,9.6
+743-88-1662,East,Ahmedabad,Normal,Male,Sports and travel,7639.2,7,2673.72,56148.12,2/22/2019,18:17,Ewallet,53474.4,4.761904762,2673.72,8.7
+595-86-2894,East,Bangalore,Member,Male,Fashion accessories,7758.4,4,1551.68,32585.28,2/6/2019,17:20,Ewallet,31033.6,4.761904762,1551.68,9.4
+182-69-8360,East,Hyderabad,Normal,Female,Electronic accessories,1892.0,4,378.4,7946.4,1/30/2019,13:32,Credit card,7568.0,4.761904762,378.4,4.0
+289-15-7034,South,Ahmedabad,Member,Male,Sports and travel,6586.4,4,1317.28,27662.88,1/11/2019,10:37,Credit card,26345.6,4.761904762,1317.28,7.5
+462-78-5240,North,Kolkata,Normal,Female,Electronic accessories,2128.8,2,212.88,4470.48,3/19/2019,14:35,Cash,4257.6,4.761904762,212.88,4.2
+868-52-7573,North,Mumbai,Normal,Female,Food and beverages,7975.2,5,1993.8,41869.8,1/14/2019,12:09,Cash,39876.0,4.761904762,1993.8,9.9
+153-58-4872,North,Delhi,Member,Female,Food and beverages,5991.2,4,1198.24,25163.04,3/1/2019,15:32,Ewallet,23964.8,4.761904762,1198.24,4.2
+662-72-2873,South,Delhi,Normal,Female,Food and beverages,3275.2,5,818.8,17194.8,1/6/2019,13:58,Ewallet,16376.0,4.761904762,818.8,9.9
+525-88-7307,South,Jaipur,Member,Male,Sports and travel,6065.6,1,303.28,6368.88,1/31/2019,13:19,Cash,6065.6,4.761904762,303.28,5.8
+689-16-9784,East,Jaipur,Normal,Male,Food and beverages,3741.6,6,1122.48,23572.08,3/11/2019,13:37,Cash,22449.6,4.761904762,1122.48,6.0
+725-56-0833,West,Bangalore,Normal,Female,Health and beauty,2585.6,10,1292.8,27148.8,2/20/2019,16:49,Credit card,25856.0,4.761904762,1292.8,10.0
+394-41-0748,East,Bangalore,Member,Female,Fashion accessories,4325.6,9,1946.52,40876.92,1/27/2019,14:55,Ewallet,38930.4,4.761904762,1946.52,9.5
+596-42-3999,East,Jaipur,Normal,Male,Food and beverages,1457.6,7,510.16,10713.36,3/10/2019,14:04,Credit card,10203.2,4.761904762,510.16,6.6
+541-89-9860,East,Hyderabad,Member,Female,Fashion accessories,6438.4,3,965.76,20280.96,2/15/2019,12:31,Cash,19315.2,4.761904762,965.76,8.1
+173-82-9529,North,Mumbai,Normal,Female,Fashion accessories,3036.0,10,1518.0,31878.0,1/26/2019,14:51,Cash,30360.0,4.761904762,1518.0,9.7
+563-36-9814,North,Hyderabad,Member,Male,Electronic accessories,6145.6,1,307.28,6452.88,2/13/2019,18:27,Ewallet,6145.6,4.761904762,307.28,7.2
+308-47-4913,South,Pune,Member,Female,Sports and travel,4180.8,10,2090.4,43898.4,3/9/2019,12:45,Credit card,41808.0,4.761904762,2090.4,6.2
+885-17-6250,West,Lucknow,Normal,Female,Health and beauty,6379.2,1,318.96,6698.16,3/6/2019,10:36,Ewallet,6379.2,4.761904762,318.96,7.3
+726-27-2396,South,Hyderabad,Normal,Female,Health and beauty,6200.0,5,1550.0,32550.0,1/24/2019,20:36,Ewallet,31000.0,4.761904762,1550.0,4.3
+316-01-3952,South,Ahmedabad,Normal,Female,Food and beverages,4341.6,5,1085.4,22793.4,3/13/2019,14:16,Ewallet,21708.0,4.761904762,1085.4,4.6
+760-54-1821,North,Bangalore,Normal,Male,Home and lifestyle,1087.2,9,489.24,10274.04,3/15/2019,10:26,Cash,9784.8,4.761904762,489.24,5.8
+793-10-3222,North,Ahmedabad,Member,Female,Health and beauty,3284.8,6,985.44,20694.24,3/5/2019,13:30,Credit card,19708.8,4.761904762,985.44,8.3
+346-12-3257,South,Lucknow,Member,Male,Electronic accessories,1539.2,9,692.64,14545.44,3/4/2019,16:28,Cash,13852.8,4.761904762,692.64,8.0
+110-05-6330,West,Lucknow,Normal,Female,Food and beverages,3154.4,6,946.32,19872.72,3/25/2019,20:18,Credit card,18926.4,4.761904762,946.32,9.4
+651-61-0874,North,Chennai,Normal,Male,Home and lifestyle,3697.6,4,739.52,15529.92,3/12/2019,20:04,Credit card,14790.4,4.761904762,739.52,6.2
+236-86-3015,West,Pune,Member,Male,Home and lifestyle,1118.4,1,55.92,1174.32,2/4/2019,13:38,Ewallet,1118.4,4.761904762,55.92,9.8
+831-64-0259,North,Kolkata,Normal,Female,Fashion accessories,3180.0,5,795.0,16695.0,2/22/2019,10:43,Ewallet,15900.0,4.761904762,795.0,9.6
+587-03-7455,East,Kolkata,Member,Female,Fashion accessories,7823.2,7,2738.12,57500.52,2/16/2019,17:30,Ewallet,54762.4,4.761904762,2738.12,4.9
+882-40-4577,East,Hyderabad,Member,Male,Sports and travel,5380.8,4,1076.16,22599.36,1/19/2019,15:28,Credit card,21523.2,4.761904762,1076.16,8.0
+732-67-5346,West,Ahmedabad,Normal,Male,Food and beverages,1103.2,5,275.8,5791.8,1/11/2019,19:07,Credit card,5516.0,4.761904762,275.8,7.8
+725-32-9708,South,Hyderabad,Member,Female,Fashion accessories,5496.8,4,1099.36,23086.56,1/4/2019,19:01,Cash,21987.2,4.761904762,1099.36,4.1
+256-08-8343,North,Hyderabad,Normal,Female,Home and lifestyle,4522.4,4,904.48,18994.08,3/4/2019,19:48,Ewallet,18089.6,4.761904762,904.48,5.5
+372-26-1506,East,Chennai,Normal,Female,Fashion accessories,1905.6,5,476.4,10004.4,1/28/2019,19:24,Ewallet,9528.0,4.761904762,476.4,5.4
+244-08-0162,West,Kolkata,Normal,Female,Health and beauty,2736.8,10,1368.4,28736.4,1/2/2019,13:00,Cash,27368.0,4.761904762,1368.4,5.1
+569-71-4390,South,Lucknow,Normal,Male,Sports and travel,1749.6,2,174.96,3674.16,1/25/2019,14:29,Ewallet,3499.2,4.761904762,174.96,6.9
+132-23-6451,South,Jaipur,Member,Male,Health and beauty,1677.6,5,419.4,8807.4,1/4/2019,13:21,Cash,8388.0,4.761904762,419.4,7.8
+696-90-2548,South,Kolkata,Normal,Male,Sports and travel,2067.2,3,310.08,6511.68,3/10/2019,18:55,Ewallet,6201.6,4.761904762,310.08,6.6
+472-15-9636,West,Lucknow,Normal,Male,Home and lifestyle,4074.4,8,1629.76,34224.96,3/22/2019,19:36,Ewallet,32595.2,4.761904762,1629.76,9.2
+268-03-6164,North,Bangalore,Normal,Male,Health and beauty,7688.8,1,384.44,8073.24,1/25/2019,16:28,Ewallet,7688.8,4.761904762,384.44,7.8
+750-57-9686,West,Kolkata,Normal,Female,Home and lifestyle,3630.4,4,726.08,15247.68,1/8/2019,13:48,Credit card,14521.6,4.761904762,726.08,8.7
+186-09-3669,West,Pune,Member,Female,Health and beauty,6520.8,1,326.04,6846.84,1/22/2019,10:57,Ewallet,6520.8,4.761904762,326.04,9.2
+848-07-1692,South,Chennai,Normal,Female,Health and beauty,4577.6,2,457.76,9612.96,1/12/2019,17:13,Ewallet,9155.2,4.761904762,457.76,8.3
+745-71-3520,West,Ahmedabad,Member,Female,Electronic accessories,2017.6,7,706.16,14829.36,2/4/2019,10:23,Cash,14123.2,4.761904762,706.16,8.2
+266-76-6436,East,Delhi,Member,Female,Food and beverages,3088.0,3,463.2,9727.2,3/28/2019,13:57,Ewallet,9264.0,4.761904762,463.2,7.5
+740-22-2500,North,Pune,Normal,Female,Electronic accessories,6724.0,3,1008.6,21180.6,1/23/2019,13:29,Cash,20172.0,4.761904762,1008.6,9.8
+271-88-8734,East,Hyderabad,Member,Female,Fashion accessories,7776.8,10,3888.4,81656.4,2/8/2019,13:00,Credit card,77768.0,4.761904762,3888.4,8.7
+301-81-8610,West,Bangalore,Member,Male,Fashion accessories,2033.6,8,813.44,17082.24,3/19/2019,19:42,Credit card,16268.8,4.761904762,813.44,6.7
+489-64-4354,West,Hyderabad,Normal,Male,Fashion accessories,1302.4,1,65.12,1367.52,3/9/2019,15:36,Cash,1302.4,4.761904762,65.12,5.0
+198-84-7132,North,Pune,Member,Male,Fashion accessories,3248.8,9,1461.96,30701.16,1/2/2019,13:40,Cash,29239.2,4.761904762,1461.96,7.0
+269-10-8440,East,Hyderabad,Member,Male,Health and beauty,4253.6,7,1488.76,31263.96,1/21/2019,18:01,Cash,29775.2,4.761904762,1488.76,8.9
+650-98-6268,North,Mumbai,Member,Female,Food and beverages,1669.6,3,250.44,5259.24,3/20/2019,13:53,Credit card,5008.8,4.761904762,250.44,8.0
+741-73-3559,South,Pune,Normal,Male,Sports and travel,5381.6,5,1345.4,28253.4,2/27/2019,17:27,Cash,26908.0,4.761904762,1345.4,6.9
+325-77-6186,North,Chennai,Member,Female,Home and lifestyle,7252.0,10,3626.0,76146.0,3/8/2019,10:53,Ewallet,72520.0,4.761904762,3626.0,7.3
+286-75-7818,North,Mumbai,Normal,Male,Fashion accessories,5526.4,2,552.64,11605.44,1/31/2019,19:48,Credit card,11052.8,4.761904762,552.64,6.9
+574-57-9721,South,Chennai,Normal,Male,Food and beverages,3461.6,2,346.16,7269.36,3/8/2019,16:53,Ewallet,6923.2,4.761904762,346.16,5.7
+459-50-7686,South,Hyderabad,Normal,Female,Electronic accessories,1876.8,6,563.04,11823.84,1/13/2019,19:14,Ewallet,11260.8,4.761904762,563.04,6.4
+616-87-0016,East,Delhi,Normal,Male,Fashion accessories,7643.2,7,2675.12,56177.52,3/9/2019,14:36,Credit card,53502.4,4.761904762,2675.12,9.6
+837-55-7229,South,Pune,Normal,Female,Fashion accessories,3795.2,1,189.76,3984.96,2/22/2019,18:19,Credit card,3795.2,4.761904762,189.76,6.8
+751-69-0068,North,Pune,Normal,Male,Sports and travel,7939.2,9,3572.64,75025.44,3/19/2019,19:09,Ewallet,71452.8,4.761904762,3572.64,9.0
+257-73-1380,South,Kolkata,Member,Male,Sports and travel,6634.4,4,1326.88,27864.48,1/20/2019,16:51,Ewallet,26537.6,4.761904762,1326.88,9.6
+345-08-4992,East,Hyderabad,Normal,Male,Home and lifestyle,2719.2,6,815.76,17130.96,3/8/2019,15:37,Credit card,16315.2,4.761904762,815.76,7.7
+549-96-4200,West,Kolkata,Member,Male,Food and beverages,1363.2,4,272.64,5725.44,3/8/2019,20:15,Ewallet,5452.8,4.761904762,272.64,7.0
+810-60-6344,South,Kolkata,Normal,Female,Electronic accessories,3268.8,8,1307.52,27457.92,2/7/2019,14:38,Credit card,26150.4,4.761904762,1307.52,6.5
+450-28-2866,East,Lucknow,Member,Male,Food and beverages,1395.2,5,348.8,7324.8,1/15/2019,19:25,Cash,6976.0,4.761904762,348.8,8.1
+394-30-3170,East,Jaipur,Member,Female,Sports and travel,7074.4,8,2829.76,59424.96,3/22/2019,19:35,Credit card,56595.2,4.761904762,2829.76,4.3
+138-17-5109,West,Ahmedabad,Member,Female,Home and lifestyle,7136.8,9,3211.56,67442.76,1/15/2019,15:42,Credit card,64231.2,4.761904762,3211.56,6.5
+192-98-7397,West,Ahmedabad,Normal,Male,Fashion accessories,1022.4,1,51.12,1073.52,1/8/2019,14:11,Ewallet,1022.4,4.761904762,51.12,9.5
+301-11-9629,West,Kolkata,Normal,Female,Sports and travel,1528.0,7,534.8,11230.8,1/15/2019,10:43,Cash,10696.0,4.761904762,534.8,9.7
+390-80-5128,West,Lucknow,Member,Female,Health and beauty,1532.0,1,76.6,1608.6,1/28/2019,17:58,Credit card,1532.0,4.761904762,76.6,9.5
+235-46-8343,South,Kolkata,Member,Male,Food and beverages,2212.8,10,1106.4,23234.4,2/14/2019,11:26,Credit card,22128.0,4.761904762,1106.4,8.9
+453-12-7053,East,Pune,Normal,Male,Fashion accessories,3659.2,3,548.88,11526.48,3/10/2019,17:38,Credit card,10977.6,4.761904762,548.88,6.5
+296-11-7041,South,Hyderabad,Member,Female,Health and beauty,2165.6,1,108.28,2273.88,1/12/2019,20:07,Credit card,2165.6,4.761904762,108.28,5.3
+449-27-2918,North,Chennai,Member,Female,Sports and travel,3129.6,1,156.48,3286.08,3/26/2019,11:02,Credit card,3129.6,4.761904762,156.48,9.6
+891-01-7034,South,Delhi,Normal,Female,Electronic accessories,5976.8,6,1793.04,37653.84,1/1/2019,19:07,Cash,35860.8,4.761904762,1793.04,6.7
+744-09-5786,South,Ahmedabad,Normal,Male,Electronic accessories,1760.8,6,528.24,11093.04,1/2/2019,18:50,Cash,10564.8,4.761904762,528.24,7.6
+727-17-0390,East,Kolkata,Normal,Female,Food and beverages,5088.8,5,1272.2,26716.2,3/16/2019,12:43,Ewallet,25444.0,4.761904762,1272.2,4.8
+568-88-3448,North,Mumbai,Normal,Male,Health and beauty,2000.0,1,100.0,2100.0,3/3/2019,15:09,Ewallet,2000.0,4.761904762,100.0,5.5
+187-83-5490,East,Delhi,Member,Male,Electronic accessories,1661.6,4,332.32,6978.72,1/31/2019,13:47,Cash,6646.4,4.761904762,332.32,4.7
+767-54-1907,North,Jaipur,Member,Female,Fashion accessories,2364.8,5,591.2,12415.2,2/13/2019,16:59,Cash,11824.0,4.761904762,591.2,6.9
+710-46-4433,South,Bangalore,Member,Female,Food and beverages,6192.0,9,2786.4,58514.4,2/15/2019,14:15,Credit card,55728.0,4.761904762,2786.4,4.5
+533-33-5337,South,Chennai,Normal,Male,Electronic accessories,6351.2,10,3175.6,66687.6,2/7/2019,20:24,Cash,63512.0,4.761904762,3175.6,6.2
+325-90-8763,South,Kolkata,Member,Female,Electronic accessories,3725.6,10,1862.8,39118.8,1/27/2019,13:58,Cash,37256.0,4.761904762,1862.8,7.6
+729-46-7422,North,Delhi,Normal,Male,Food and beverages,2871.2,1,143.56,3014.76,2/23/2019,16:52,Credit card,2871.2,4.761904762,143.56,7.9
+639-76-1242,West,Hyderabad,Normal,Male,Food and beverages,3241.6,5,810.4,17018.4,2/3/2019,15:19,Cash,16208.0,4.761904762,810.4,4.5
+234-03-4040,North,Kolkata,Member,Female,Food and beverages,5844.0,10,2922.0,61362.0,3/3/2019,12:25,Credit card,58440.0,4.761904762,2922.0,8.7
+326-71-2155,South,Jaipur,Normal,Female,Sports and travel,5916.0,4,1183.2,24847.2,2/3/2019,10:02,Cash,23664.0,4.761904762,1183.2,6.1
+320-32-8842,North,Chennai,Member,Female,Food and beverages,1809.6,1,90.48,1900.08,3/17/2019,18:58,Cash,1809.6,4.761904762,90.48,6.4
+470-32-9057,East,Pune,Member,Male,Food and beverages,4107.2,5,1026.8,21562.8,3/28/2019,15:31,Credit card,20536.0,4.761904762,1026.8,9.1
+878-30-2331,South,Jaipur,Member,Female,Sports and travel,4364.0,10,2182.0,45822.0,3/2/2019,11:22,Credit card,43640.0,4.761904762,2182.0,7.1
+440-59-5691,West,Chennai,Member,Female,Health and beauty,2972.0,7,1040.2,21844.2,2/8/2019,13:12,Credit card,20804.0,4.761904762,1040.2,7.7
+554-53-3790,South,Delhi,Normal,Male,Sports and travel,2961.6,6,888.48,18658.08,3/22/2019,18:33,Cash,17769.6,4.761904762,888.48,4.5
+746-19-0921,South,Pune,Normal,Male,Food and beverages,1726.4,1,86.32,1812.72,2/9/2019,10:02,Ewallet,1726.4,4.761904762,86.32,7.2
+233-34-0817,South,Mumbai,Member,Female,Electronic accessories,7907.2,1,395.36,8302.56,2/15/2019,11:21,Cash,7907.2,4.761904762,395.36,8.4
+767-05-1286,South,Mumbai,Member,Female,Home and lifestyle,6701.6,6,2010.48,42220.08,1/23/2019,12:10,Ewallet,40209.6,4.761904762,2010.48,5.4
+340-21-9136,North,Mumbai,Member,Female,Sports and travel,3204.0,4,640.8,13456.8,1/25/2019,11:40,Cash,12816.0,4.761904762,640.8,9.7
+405-31-3305,North,Ahmedabad,Member,Male,Fashion accessories,3450.4,10,1725.2,36229.2,2/2/2019,18:31,Credit card,34504.0,4.761904762,1725.2,5.5
+731-59-7531,West,Hyderabad,Member,Male,Health and beauty,5805.6,8,2322.24,48767.04,3/30/2019,17:58,Cash,46444.8,4.761904762,2322.24,4.6
+676-39-6028,West,Chennai,Member,Female,Electronic accessories,5155.2,5,1288.8,27064.8,3/30/2019,17:04,Cash,25776.0,4.761904762,1288.8,6.6
+502-05-1910,West,Mumbai,Normal,Male,Health and beauty,5214.4,3,782.16,16425.36,2/25/2019,20:35,Credit card,15643.2,4.761904762,782.16,6.3
+485-30-8700,West,Hyderabad,Normal,Female,Sports and travel,2660.8,5,665.2,13969.2,3/18/2019,16:10,Credit card,13304.0,4.761904762,665.2,4.2
+598-47-9715,West,Hyderabad,Normal,Male,Electronic accessories,6725.6,4,1345.12,28247.52,3/7/2019,16:54,Ewallet,26902.4,4.761904762,1345.12,4.4
+701-69-8742,East,Ahmedabad,Normal,Male,Sports and travel,2749.6,10,1374.8,28870.8,3/16/2019,10:11,Ewallet,27496.0,4.761904762,1374.8,6.7
+575-67-1508,South,Bangalore,Normal,Male,Electronic accessories,3088.0,1,154.4,3242.4,1/29/2019,11:26,Ewallet,3088.0,4.761904762,154.4,6.7
+541-08-3113,West,Kolkata,Normal,Male,Food and beverages,5277.6,8,2111.04,44331.84,2/2/2019,20:29,Cash,42220.8,4.761904762,2111.04,8.4
+246-11-3901,North,Lucknow,Normal,Female,Electronic accessories,2624.0,10,1312.0,27552.0,2/15/2019,12:12,Cash,26240.0,4.761904762,1312.0,6.2
+674-15-9296,East,Hyderabad,Normal,Male,Sports and travel,2971.2,5,742.8,15598.8,1/8/2019,13:05,Ewallet,14856.0,4.761904762,742.8,5.0
+305-18-3552,North,Kolkata,Member,Male,Home and lifestyle,4830.4,10,2415.2,50719.2,2/12/2019,16:19,Cash,48304.0,4.761904762,2415.2,6.0
+493-65-6248,East,Kolkata,Member,Female,Sports and travel,2958.4,10,1479.2,31063.2,1/1/2019,19:48,Credit card,29584.0,4.761904762,1479.2,7.0
+438-01-4015,South,Hyderabad,Member,Female,Sports and travel,3959.2,4,791.84,16628.64,3/21/2019,15:25,Ewallet,15836.8,4.761904762,791.84,6.6
+709-58-4068,West,Ahmedabad,Normal,Female,Fashion accessories,3287.2,10,1643.6,34515.6,2/28/2019,14:42,Cash,32872.0,4.761904762,1643.6,7.3
+795-49-7276,South,Delhi,Normal,Male,Fashion accessories,2972.0,4,594.4,12482.4,3/23/2019,18:59,Ewallet,11888.0,4.761904762,594.4,8.3
+556-72-8512,West,Pune,Normal,Male,Home and lifestyle,1836.8,1,91.84,1928.64,1/30/2019,20:47,Cash,1836.8,4.761904762,91.84,4.3
+627-95-3243,South,Kolkata,Member,Female,Home and lifestyle,6214.4,9,2796.48,58726.08,2/4/2019,13:21,Ewallet,55929.6,4.761904762,2796.48,9.8
+686-41-0932,North,Lucknow,Normal,Female,Fashion accessories,2776.0,2,277.6,5829.6,3/13/2019,19:48,Ewallet,5552.0,4.761904762,277.6,8.2
+510-09-5628,North,Hyderabad,Member,Female,Fashion accessories,1572.8,10,786.4,16514.4,3/15/2019,18:20,Credit card,15728.0,4.761904762,786.4,7.2
+608-04-3797,South,Bangalore,Member,Female,Health and beauty,2025.6,8,810.24,17015.04,3/5/2019,20:24,Ewallet,16204.8,4.761904762,810.24,8.7
+148-82-2527,South,Ahmedabad,Member,Female,Home and lifestyle,969.6,10,484.8,10180.8,3/5/2019,13:44,Credit card,9696.0,4.761904762,484.8,8.4
+437-53-3084,North,Jaipur,Normal,Male,Fashion accessories,7991.2,2,799.12,16781.52,2/26/2019,11:48,Ewallet,15982.4,4.761904762,799.12,7.1
+632-32-4574,East,Kolkata,Normal,Male,Sports and travel,6073.6,8,2429.44,51018.24,3/20/2019,14:14,Cash,48588.8,4.761904762,2429.44,5.5
+556-97-7101,North,Chennai,Normal,Female,Electronic accessories,5057.6,2,505.76,10620.96,1/1/2019,15:51,Cash,10115.2,4.761904762,505.76,8.5
+862-59-8517,East,Kolkata,Normal,Female,Food and beverages,7219.2,6,2165.76,45480.96,1/27/2019,11:17,Cash,43315.2,4.761904762,2165.76,6.2
+401-18-8016,East,Pune,Member,Female,Sports and travel,7850.4,1,392.52,8242.92,1/21/2019,17:36,Cash,7850.4,4.761904762,392.52,8.9
+420-18-8989,East,Bangalore,Member,Female,Sports and travel,4121.6,8,1648.64,34621.44,2/2/2019,15:47,Cash,32972.8,4.761904762,1648.64,9.6
+277-63-2961,East,Kolkata,Member,Male,Sports and travel,5917.6,1,295.88,6213.48,2/3/2019,15:53,Credit card,5917.6,4.761904762,295.88,5.4
+573-98-8548,North,Ahmedabad,Member,Female,Fashion accessories,2552.0,1,127.6,2679.6,1/5/2019,12:40,Ewallet,2552.0,4.761904762,127.6,9.1
+620-02-2046,East,Chennai,Normal,Male,Home and lifestyle,5552.0,2,555.2,11659.2,1/27/2019,19:48,Ewallet,11104.0,4.761904762,555.2,9.0
+282-35-2475,South,Bangalore,Normal,Female,Sports and travel,7464.8,2,746.48,15676.08,3/25/2019,17:53,Cash,14929.6,4.761904762,746.48,6.3
+511-54-3087,South,Mumbai,Normal,Male,Sports and travel,7076.0,1,353.8,7429.8,2/25/2019,16:36,Credit card,7076.0,4.761904762,353.8,9.5
+726-29-6793,East,Lucknow,Member,Male,Electronic accessories,1934.4,8,773.76,16248.96,1/28/2019,20:54,Ewallet,15475.2,4.761904762,773.76,9.8
+387-49-4215,North,Bangalore,Member,Female,Sports and travel,3880.0,3,582.0,12222.0,1/8/2019,12:50,Cash,11640.0,4.761904762,582.0,6.7
+862-17-9201,North,Ahmedabad,Normal,Female,Food and beverages,6724.0,6,2017.2,42361.2,1/29/2019,10:48,Credit card,40344.0,4.761904762,2017.2,7.7
+291-21-5991,West,Mumbai,Member,Male,Health and beauty,4903.2,5,1225.8,25741.8,3/29/2019,14:28,Cash,24516.0,4.761904762,1225.8,7.0
+602-80-9671,South,Ahmedabad,Member,Female,Home and lifestyle,1276.0,6,382.8,8038.8,2/9/2019,17:15,Credit card,7656.0,4.761904762,382.8,5.1
+347-72-6115,South,Hyderabad,Member,Female,Sports and travel,7259.2,7,2540.72,53355.12,1/16/2019,18:03,Credit card,50814.4,4.761904762,2540.72,6.2
+209-61-0206,West,Kolkata,Normal,Female,Home and lifestyle,3432.8,5,858.2,18022.2,1/5/2019,17:29,Ewallet,17164.0,4.761904762,858.2,6.1
+595-27-4851,West,Delhi,Normal,Female,Fashion accessories,4342.4,7,1519.84,31916.64,1/27/2019,18:05,Ewallet,30396.8,4.761904762,1519.84,9.3
+189-52-0236,South,Mumbai,Normal,Male,Electronic accessories,7964.0,7,2787.4,58535.4,3/14/2019,12:07,Cash,55748.0,4.761904762,2787.4,7.6
+503-07-0930,North,Ahmedabad,Member,Male,Sports and travel,4671.2,7,1634.92,34333.32,2/23/2019,19:49,Credit card,32698.4,4.761904762,1634.92,8.2
+413-20-6708,West,Jaipur,Member,Female,Fashion accessories,4117.6,1,205.88,4323.48,3/18/2019,15:52,Ewallet,4117.6,4.761904762,205.88,8.5
+425-85-2085,East,Bangalore,Member,Male,Health and beauty,4388.8,5,1097.2,23041.2,3/29/2019,16:48,Ewallet,21944.0,4.761904762,1097.2,9.8
+521-18-7827,East,Hyderabad,Member,Male,Home and lifestyle,3151.2,5,787.8,16543.8,1/22/2019,20:46,Credit card,15756.0,4.761904762,787.8,8.7
+220-28-1851,East,Bangalore,Normal,Male,Home and lifestyle,2778.4,2,277.84,5834.64,3/1/2019,18:14,Ewallet,5556.8,4.761904762,277.84,9.7
+600-38-9738,West,Mumbai,Member,Male,Sports and travel,5753.6,5,1438.4,30206.4,1/17/2019,15:05,Credit card,28768.0,4.761904762,1438.4,4.3
+734-91-1155,North,Delhi,Normal,Female,Electronic accessories,3656.8,3,548.52,11518.92,3/26/2019,10:34,Credit card,10970.4,4.761904762,548.52,7.7
+451-28-5717,North,Ahmedabad,Member,Female,Home and lifestyle,6653.6,6,1996.08,41917.68,3/20/2019,11:23,Cash,39921.6,4.761904762,1996.08,7.3
+609-81-8548,West,Bangalore,Member,Female,Home and lifestyle,2995.2,6,898.56,18869.76,2/6/2019,13:55,Credit card,17971.2,4.761904762,898.56,5.9
+133-14-7229,East,Delhi,Normal,Male,Health and beauty,5029.6,2,502.96,10562.16,1/1/2019,11:43,Cash,10059.2,4.761904762,502.96,5.0
+534-01-4457,West,Mumbai,Normal,Male,Food and beverages,6536.8,6,1961.04,41181.84,1/27/2019,14:36,Credit card,39220.8,4.761904762,1961.04,8.0
+719-89-8991,North,Chennai,Member,Female,Sports and travel,7312.8,5,1828.2,38392.2,2/25/2019,16:03,Ewallet,36564.0,4.761904762,1828.2,7.1
+286-62-6248,West,Hyderabad,Normal,Male,Fashion accessories,3136.8,4,627.36,13174.56,1/16/2019,20:03,Credit card,12547.2,4.761904762,627.36,9.0
+339-38-9982,East,Mumbai,Member,Male,Fashion accessories,4788.8,2,478.88,10056.48,1/13/2019,14:55,Ewallet,9577.6,4.761904762,478.88,6.7
+827-44-5872,West,Ahmedabad,Member,Female,Food and beverages,4348.8,10,2174.4,45662.4,2/7/2019,11:28,Credit card,43488.0,4.761904762,2174.4,6.1
+827-77-7633,South,Jaipur,Normal,Male,Sports and travel,7847.2,9,3531.24,74156.04,2/17/2019,19:41,Cash,70624.8,4.761904762,3531.24,9.3
+287-83-1405,East,Bangalore,Normal,Male,Health and beauty,2034.4,6,610.32,12816.72,2/12/2019,19:01,Ewallet,12206.4,4.761904762,610.32,7.0
+435-13-4908,North,Bangalore,Member,Male,Fashion accessories,6934.4,8,2773.76,58248.96,1/24/2019,18:04,Credit card,55475.2,4.761904762,2773.76,7.2
+857-67-9057,East,Bangalore,Normal,Male,Electronic accessories,1836.0,10,918.0,19278.0,2/6/2019,19:20,Ewallet,18360.0,4.761904762,918.0,8.2
+236-27-1144,North,Kolkata,Normal,Female,Food and beverages,1304.8,9,587.16,12330.36,3/26/2019,10:31,Ewallet,11743.2,4.761904762,587.16,8.4
+892-05-6689,West,Delhi,Normal,Female,Home and lifestyle,2265.6,5,566.4,11894.4,3/11/2019,13:28,Ewallet,11328.0,4.761904762,566.4,6.2
+583-41-4548,South,Ahmedabad,Normal,Male,Home and lifestyle,1333.6,7,466.76,9801.96,2/7/2019,11:36,Ewallet,9335.2,4.761904762,466.76,7.4
+339-12-4827,East,Lucknow,Member,Female,Fashion accessories,5916.8,1,295.84,6212.64,1/5/2019,11:32,Credit card,5916.8,4.761904762,295.84,5.0
+643-38-7867,North,Chennai,Normal,Male,Home and lifestyle,7835.2,1,391.76,8226.96,3/7/2019,11:44,Ewallet,7835.2,4.761904762,391.76,6.9
+308-81-0538,West,Delhi,Normal,Female,Fashion accessories,5844.0,4,1168.8,24544.8,2/25/2019,17:16,Credit card,23376.0,4.761904762,1168.8,4.9
+358-88-9262,North,Jaipur,Member,Female,Food and beverages,6998.4,6,2099.52,44089.92,2/1/2019,18:43,Ewallet,41990.4,4.761904762,2099.52,5.1
+460-35-4390,North,Ahmedabad,Normal,Male,Home and lifestyle,2454.4,3,368.16,7731.36,1/22/2019,11:00,Ewallet,7363.2,4.761904762,368.16,9.1
+343-87-0864,West,Ahmedabad,Member,Male,Health and beauty,6070.4,1,303.52,6373.92,1/3/2019,10:30,Credit card,6070.4,4.761904762,303.52,7.1
+173-50-1108,East,Kolkata,Member,Female,Sports and travel,1614.4,4,322.88,6780.48,2/13/2019,12:14,Credit card,6457.6,4.761904762,322.88,5.0
+243-47-2663,East,Chennai,Member,Male,Electronic accessories,1501.6,6,450.48,9460.08,1/28/2019,16:43,Credit card,9009.6,4.761904762,450.48,5.5
+841-18-8232,East,Mumbai,Normal,Female,Food and beverages,5696.0,1,284.8,5980.8,1/5/2019,20:40,Credit card,5696.0,4.761904762,284.8,9.2
+701-23-5550,East,Hyderabad,Member,Male,Home and lifestyle,3104.8,4,620.96,13040.16,3/19/2019,13:40,Ewallet,12419.2,4.761904762,620.96,4.9
+647-50-1224,East,Bangalore,Normal,Female,Fashion accessories,2353.6,10,1176.8,24712.8,1/12/2019,16:23,Ewallet,23536.0,4.761904762,1176.8,8.9
+541-48-8554,North,Hyderabad,Normal,Male,Sports and travel,4876.0,9,2194.2,46078.2,1/7/2019,12:08,Credit card,43884.0,4.761904762,2194.2,6.0
+539-21-7227,North,Mumbai,Normal,Female,Sports and travel,4123.2,5,1030.8,21646.8,1/26/2019,17:45,Cash,20616.0,4.761904762,1030.8,4.2
+213-32-1216,North,Mumbai,Normal,Female,Electronic accessories,5284.8,6,1585.44,33294.24,1/23/2019,10:28,Cash,31708.8,4.761904762,1585.44,7.3
+747-58-7183,South,Lucknow,Normal,Male,Fashion accessories,4581.6,3,687.24,14432.04,2/9/2019,20:31,Ewallet,13744.8,4.761904762,687.24,6.5
+582-52-8065,North,Delhi,Normal,Female,Fashion accessories,4344.8,9,1955.16,41058.36,2/22/2019,10:49,Cash,39103.2,4.761904762,1955.16,8.9
+210-57-1719,North,Jaipur,Normal,Female,Health and beauty,4659.2,9,2096.64,44029.44,2/5/2019,12:34,Cash,41932.8,4.761904762,2096.64,9.7
+399-69-4630,West,Lucknow,Normal,Male,Electronic accessories,1776.8,6,533.04,11193.84,3/7/2019,10:23,Credit card,10660.8,4.761904762,533.04,8.6
+134-75-2619,North,Lucknow,Member,Male,Electronic accessories,1545.6,7,540.96,11360.16,3/25/2019,18:51,Cash,10819.2,4.761904762,540.96,6.9
+356-44-8813,East,Chennai,Normal,Male,Home and lifestyle,2998.4,3,449.76,9444.96,1/20/2019,13:45,Credit card,8995.2,4.761904762,449.76,7.7
+198-66-9832,East,Pune,Member,Female,Fashion accessories,5763.2,2,576.32,12102.72,2/4/2019,19:38,Cash,11526.4,4.761904762,576.32,9.5
+283-26-5248,North,Ahmedabad,Member,Female,Food and beverages,7881.6,10,3940.8,82756.8,1/30/2019,20:23,Ewallet,78816.0,4.761904762,3940.8,4.5
+712-39-0363,West,Chennai,Member,Male,Food and beverages,3332.8,6,999.84,20996.64,1/2/2019,15:24,Ewallet,19996.8,4.761904762,999.84,5.6
+218-59-9410,South,Hyderabad,Member,Female,Home and lifestyle,5793.6,3,869.04,18249.84,3/29/2019,16:54,Ewallet,17380.8,4.761904762,869.04,8.2
+174-75-0888,East,Delhi,Normal,Male,Electronic accessories,1726.4,9,776.88,16314.48,3/14/2019,12:32,Cash,15537.6,4.761904762,776.88,7.3
+866-99-7614,East,Bangalore,Normal,Male,Food and beverages,7136.0,10,3568.0,74928.0,2/11/2019,15:42,Credit card,71360.0,4.761904762,3568.0,4.4
+134-54-4720,West,Bangalore,Normal,Female,Electronic accessories,3393.6,8,1357.44,28506.24,1/30/2019,13:58,Ewallet,27148.8,4.761904762,1357.44,5.7
+760-90-2357,East,Pune,Member,Male,Electronic accessories,5960.8,6,1788.24,37553.04,3/20/2019,15:08,Ewallet,35764.8,4.761904762,1788.24,5.0
+514-37-2845,East,Delhi,Normal,Male,Fashion accessories,7940.0,2,794.0,16674.0,3/20/2019,13:02,Cash,15880.0,4.761904762,794.0,9.0
+698-98-5964,East,Hyderabad,Normal,Female,Food and beverages,6496.8,10,3248.4,68216.4,1/17/2019,13:01,Credit card,64968.0,4.761904762,3248.4,6.3
+718-57-9773,West,Chennai,Normal,Female,Sports and travel,3946.4,10,1973.2,41437.2,2/3/2019,16:40,Credit card,39464.0,4.761904762,1973.2,9.4
+651-88-7328,South,Jaipur,Normal,Female,Fashion accessories,5259.2,9,2366.64,49699.44,1/1/2019,13:55,Cash,47332.8,4.761904762,2366.64,7.7
+241-11-2261,South,Lucknow,Normal,Female,Fashion accessories,6388.8,7,2236.08,46957.68,1/10/2019,10:33,Credit card,44721.6,4.761904762,2236.08,5.5
+408-26-9866,East,Kolkata,Normal,Female,Sports and travel,5918.4,7,2071.44,43500.24,3/2/2019,16:42,Ewallet,41428.8,4.761904762,2071.44,4.1
+834-83-1826,West,Kolkata,Member,Female,Home and lifestyle,6563.2,5,1640.8,34456.8,2/25/2019,17:16,Credit card,32816.0,4.761904762,1640.8,7.6
+343-61-3544,South,Jaipur,Member,Male,Sports and travel,2133.6,10,1066.8,22402.8,1/29/2019,11:48,Cash,21336.0,4.761904762,1066.8,8.6
+239-48-4278,South,Delhi,Member,Male,Food and beverages,810.4,7,283.64,5956.44,3/10/2019,19:35,Ewallet,5672.8,4.761904762,283.64,8.3
+355-34-6244,East,Bangalore,Normal,Male,Food and beverages,5791.2,2,579.12,12161.52,1/13/2019,19:55,Credit card,11582.4,4.761904762,579.12,8.1
+550-84-8664,West,Delhi,Normal,Male,Sports and travel,6872.8,5,1718.2,36082.2,3/22/2019,14:33,Credit card,34364.0,4.761904762,1718.2,8.6
+339-96-8318,North,Chennai,Member,Male,Fashion accessories,6504.8,7,2276.68,47810.28,3/1/2019,19:49,Ewallet,45533.6,4.761904762,2276.68,6.3
+458-61-0011,North,Hyderabad,Normal,Male,Food and beverages,4824.0,4,964.8,20260.8,2/20/2019,18:43,Cash,19296.0,4.761904762,964.8,5.8
+592-34-6155,South,Kolkata,Normal,Male,Food and beverages,2541.6,4,508.32,10674.72,1/14/2019,14:43,Ewallet,10166.4,4.761904762,508.32,6.2
+797-88-0493,East,Bangalore,Normal,Female,Health and beauty,5141.6,4,1028.32,21594.72,3/26/2019,13:54,Cash,20566.4,4.761904762,1028.32,7.7
+207-73-1363,South,Delhi,Normal,Male,Health and beauty,5560.8,2,556.08,11677.68,3/1/2019,12:15,Ewallet,11121.6,4.761904762,556.08,8.1
+390-31-6381,North,Jaipur,Normal,Male,Food and beverages,2177.6,3,326.64,6859.44,1/7/2019,12:37,Cash,6532.8,4.761904762,326.64,7.3
+443-82-0585,South,Ahmedabad,Member,Female,Health and beauty,6214.4,4,1242.88,26100.48,2/1/2019,19:54,Cash,24857.6,4.761904762,1242.88,8.4
+339-18-7061,West,Pune,Member,Female,Fashion accessories,7438.4,2,743.84,15620.64,2/13/2019,15:06,Credit card,14876.8,4.761904762,743.84,8.0
+359-90-3665,South,Ahmedabad,Member,Female,Fashion accessories,1446.4,4,289.28,6074.88,1/14/2019,18:03,Credit card,5785.6,4.761904762,289.28,9.5
+375-72-3056,East,Ahmedabad,Normal,Male,Sports and travel,5044.8,3,756.72,15891.12,1/19/2019,15:58,Ewallet,15134.4,4.761904762,756.72,7.0
+127-47-6963,South,Ahmedabad,Normal,Male,Health and beauty,4136.8,4,827.36,17374.56,3/9/2019,13:53,Credit card,16547.2,4.761904762,827.36,9.8
+278-86-2735,North,Pune,Normal,Female,Food and beverages,4187.2,3,628.08,13189.68,3/27/2019,14:03,Cash,12561.6,4.761904762,628.08,9.2
+695-28-6250,East,Jaipur,Normal,Female,Sports and travel,3444.8,5,861.2,18085.2,2/4/2019,16:38,Ewallet,17224.0,4.761904762,861.2,7.7
+379-17-6588,North,Hyderabad,Normal,Male,Fashion accessories,4768.8,10,2384.4,50072.4,3/14/2019,11:07,Cash,47688.0,4.761904762,2384.4,5.3
+227-50-3718,South,Jaipur,Normal,Male,Health and beauty,1169.6,5,292.4,6140.4,3/4/2019,12:23,Cash,5848.0,4.761904762,292.4,4.4
+302-15-2162,North,Pune,Member,Male,Health and beauty,3722.4,6,1116.72,23451.12,3/3/2019,10:54,Credit card,22334.4,4.761904762,1116.72,4.3
+788-07-8452,West,Ahmedabad,Member,Female,Home and lifestyle,1939.2,7,678.72,14253.12,1/27/2019,17:38,Ewallet,13574.4,4.761904762,678.72,9.4
+560-49-6611,West,Ahmedabad,Member,Female,Sports and travel,3646.4,1,182.32,3828.72,2/7/2019,14:13,Cash,3646.4,4.761904762,182.32,9.8
+880-35-0356,North,Delhi,Member,Female,Sports and travel,6016.0,3,902.4,18950.4,2/5/2019,11:51,Ewallet,18048.0,4.761904762,902.4,4.8
+585-11-6748,South,Chennai,Member,Male,Sports and travel,7744.0,3,1161.6,24393.6,3/15/2019,13:05,Cash,23232.0,4.761904762,1161.6,5.3
+470-31-3286,North,Jaipur,Normal,Male,Health and beauty,1185.6,3,177.84,3734.64,3/1/2019,11:30,Credit card,3556.8,4.761904762,177.84,8.7
+152-68-2907,West,Mumbai,Normal,Male,Food and beverages,4176.0,3,626.4,13154.4,2/15/2019,13:30,Credit card,12528.0,4.761904762,626.4,9.5
+123-35-4896,South,Pune,Normal,Female,Sports and travel,3732.8,9,1679.76,35274.96,2/17/2019,19:11,Ewallet,33595.2,4.761904762,1679.76,5.3
+258-69-7810,South,Kolkata,Normal,Female,Fashion accessories,2948.0,5,737.0,15477.0,1/26/2019,18:53,Cash,14740.0,4.761904762,737.0,9.2
+334-64-2006,East,Ahmedabad,Member,Female,Home and lifestyle,5625.6,2,562.56,11813.76,3/24/2019,14:22,Ewallet,11251.2,4.761904762,562.56,9.6
+219-61-4139,West,Kolkata,Normal,Male,Electronic accessories,6646.4,1,332.32,6978.72,1/23/2019,17:16,Ewallet,6646.4,4.761904762,332.32,6.4
+881-41-7302,West,Delhi,Normal,Female,Fashion accessories,5199.2,1,259.96,5459.16,1/26/2019,10:06,Credit card,5199.2,4.761904762,259.96,4.5
+373-09-4567,South,Pune,Normal,Male,Food and beverages,6204.8,10,3102.4,65150.4,3/14/2019,20:35,Ewallet,62048.0,4.761904762,3102.4,6.9
+642-30-6693,South,Kolkata,Normal,Female,Sports and travel,4360.8,6,1308.24,27473.04,3/17/2019,13:54,Ewallet,26164.8,4.761904762,1308.24,7.8
+484-22-8230,North,Ahmedabad,Member,Female,Fashion accessories,4151.2,7,1452.92,30511.32,1/8/2019,20:08,Cash,29058.4,4.761904762,1452.92,4.5
+830-58-2383,West,Kolkata,Normal,Male,Home and lifestyle,2540.0,4,508.0,10668.0,2/8/2019,15:26,Cash,10160.0,4.761904762,508.0,8.6
+559-98-9873,West,Kolkata,Member,Female,Fashion accessories,4292.0,7,1502.2,31546.2,2/10/2019,12:56,Ewallet,30044.0,4.761904762,1502.2,5.2
+544-32-5024,South,Pune,Member,Female,Food and beverages,3983.2,4,796.64,16729.44,3/28/2019,19:16,Credit card,15932.8,4.761904762,796.64,6.4
+318-12-0304,South,Pune,Normal,Male,Fashion accessories,2448.8,1,122.44,2571.24,1/23/2019,12:20,Ewallet,2448.8,4.761904762,122.44,5.2
+349-97-8902,East,Mumbai,Member,Male,Food and beverages,4631.2,2,463.12,9725.52,1/17/2019,10:37,Ewallet,9262.4,4.761904762,463.12,8.9
+421-95-9805,East,Lucknow,Normal,Female,Electronic accessories,2316.8,1,115.84,2432.64,2/7/2019,10:18,Credit card,2316.8,4.761904762,115.84,6.2
+277-35-5865,North,Bangalore,Member,Female,Food and beverages,7917.6,9,3562.92,74821.32,3/9/2019,11:23,Cash,71258.4,4.761904762,3562.92,6.7
+789-23-8625,West,Kolkata,Member,Male,Fashion accessories,7457.6,3,1118.64,23491.44,1/24/2019,11:45,Cash,22372.8,4.761904762,1118.64,7.2
+284-54-4231,West,Chennai,Member,Male,Sports and travel,6474.4,1,323.72,6798.12,1/19/2019,16:08,Credit card,6474.4,4.761904762,323.72,9.0
+443-59-0061,South,Kolkata,Member,Male,Food and beverages,5396.0,10,2698.0,56658.0,2/3/2019,11:25,Ewallet,53960.0,4.761904762,2698.0,4.2
+509-29-3912,North,Hyderabad,Member,Female,Sports and travel,3097.6,9,1393.92,29272.32,3/20/2019,12:24,Ewallet,27878.4,4.761904762,1393.92,4.2
+327-40-9673,North,Bangalore,Member,Male,Sports and travel,5808.0,6,1742.4,36590.4,1/13/2019,19:51,Cash,34848.0,4.761904762,1742.4,6.9
+840-19-2096,South,Hyderabad,Member,Male,Electronic accessories,7032.8,5,1758.2,36922.2,3/14/2019,18:10,Ewallet,35164.0,4.761904762,1758.2,4.4
+828-46-6863,North,Jaipur,Member,Male,Food and beverages,7882.4,6,2364.72,49659.12,1/23/2019,11:22,Credit card,47294.4,4.761904762,2364.72,4.0
+641-96-3695,West,Kolkata,Member,Female,Fashion accessories,3476.8,6,1043.04,21903.84,2/7/2019,17:55,Ewallet,20860.8,4.761904762,1043.04,8.5
+420-97-3340,South,Hyderabad,Normal,Female,Food and beverages,5734.4,3,860.16,18063.36,3/28/2019,15:30,Credit card,17203.2,4.761904762,860.16,9.2
+436-54-4512,East,Hyderabad,Member,Female,Food and beverages,7328.8,1,366.44,7695.24,3/20/2019,19:44,Cash,7328.8,4.761904762,366.44,9.8
+670-79-6321,West,Lucknow,Member,Female,Home and lifestyle,7567.2,7,2648.52,55618.92,1/17/2019,15:27,Credit card,52970.4,4.761904762,2648.52,4.9
+852-62-7105,East,Lucknow,Normal,Female,Fashion accessories,6660.0,10,3330.0,69930.0,1/12/2019,11:25,Credit card,66600.0,4.761904762,3330.0,4.4
+598-06-7312,South,Kolkata,Member,Male,Fashion accessories,7308.0,1,365.4,7673.4,2/16/2019,15:42,Cash,7308.0,4.761904762,365.4,6.8
+135-13-8269,South,Chennai,Member,Female,Food and beverages,6310.4,2,631.04,13251.84,1/26/2019,16:04,Cash,12620.8,4.761904762,631.04,9.1
+816-57-2053,West,Jaipur,Normal,Male,Sports and travel,4869.6,2,486.96,10226.16,3/9/2019,12:37,Ewallet,9739.2,4.761904762,486.96,8.7
+628-90-8624,West,Hyderabad,Member,Male,Health and beauty,6606.4,10,3303.2,69367.2,3/14/2019,14:41,Cash,66064.0,4.761904762,3303.2,5.0
+856-66-2701,West,Hyderabad,Member,Male,Home and lifestyle,4264.0,3,639.6,13431.6,1/25/2019,14:19,Ewallet,12792.0,4.761904762,639.6,7.5
+308-39-1707,East,Lucknow,Normal,Female,Fashion accessories,967.2,1,48.36,1015.56,1/26/2019,18:19,Credit card,967.2,4.761904762,48.36,8.2
+149-61-1929,North,Pune,Normal,Male,Sports and travel,5135.2,10,2567.6,53919.6,1/19/2019,14:08,Credit card,51352.0,4.761904762,2567.6,6.7
+655-07-2265,East,Chennai,Normal,Male,Electronic accessories,6264.8,3,939.72,19734.12,3/5/2019,16:38,Ewallet,18794.4,4.761904762,939.72,5.4
+589-02-8023,South,Delhi,Member,Male,Food and beverages,6701.6,2,670.16,14073.36,1/15/2019,10:54,Credit card,13403.2,4.761904762,670.16,7.0
+420-04-7590,South,Ahmedabad,Normal,Male,Home and lifestyle,7976.0,3,1196.4,25124.4,3/18/2019,11:29,Ewallet,23928.0,4.761904762,1196.4,4.7
+182-88-2763,South,Jaipur,Member,Male,Food and beverages,6392.8,3,958.92,20137.32,3/20/2019,19:28,Credit card,19178.4,4.761904762,958.92,5.0
+188-55-0967,North,Mumbai,Member,Male,Health and beauty,5317.6,10,2658.8,55834.8,1/15/2019,15:01,Credit card,53176.0,4.761904762,2658.8,5.0
+610-46-4100,South,Hyderabad,Normal,Male,Health and beauty,2316.0,7,810.6,17022.6,3/3/2019,20:31,Credit card,16212.0,4.761904762,810.6,6.0
+318-81-2368,West,Mumbai,Normal,Female,Electronic accessories,3696.0,1,184.8,3880.8,3/19/2019,12:16,Cash,3696.0,4.761904762,184.8,6.3
+364-33-8584,West,Delhi,Member,Female,Food and beverages,1410.4,5,352.6,7404.6,3/8/2019,15:27,Cash,7052.0,4.761904762,352.6,8.5
+665-63-9737,West,Pune,Normal,Male,Fashion accessories,4193.6,3,629.04,13209.84,2/27/2019,17:36,Ewallet,12580.8,4.761904762,629.04,7.5
+695-09-5146,South,Kolkata,Member,Female,Food and beverages,7903.2,3,1185.48,24895.08,2/23/2019,20:00,Ewallet,23709.6,4.761904762,1185.48,6.4
+155-45-3814,South,Lucknow,Member,Female,Electronic accessories,7084.0,8,2833.6,59505.6,3/19/2019,15:29,Ewallet,56672.0,4.761904762,2833.6,4.7
+794-32-2436,West,Jaipur,Member,Male,Electronic accessories,4453.6,2,445.36,9352.56,3/27/2019,15:08,Ewallet,8907.2,4.761904762,445.36,6.0
+131-15-8856,East,Hyderabad,Member,Female,Food and beverages,5801.6,8,2320.64,48733.44,3/30/2019,19:26,Credit card,46412.8,4.761904762,2320.64,4.0
+273-84-2164,North,Ahmedabad,Member,Male,Electronic accessories,964.0,5,241.0,5061.0,2/16/2019,15:53,Ewallet,4820.0,4.761904762,241.0,5.5
+706-36-6154,East,Chennai,Member,Male,Home and lifestyle,1548.8,9,696.96,14636.16,1/18/2019,18:43,Ewallet,13939.2,4.761904762,696.96,8.7
+778-89-7974,North,Delhi,Normal,Male,Health and beauty,5616.8,6,1685.04,35385.84,3/30/2019,14:58,Cash,33700.8,4.761904762,1685.04,7.4
+574-31-8277,North,Lucknow,Member,Male,Fashion accessories,2690.4,1,134.52,2824.92,3/20/2019,19:55,Cash,2690.4,4.761904762,134.52,5.6
+859-71-0933,West,Lucknow,Member,Female,Sports and travel,1239.2,2,123.92,2602.32,1/16/2019,15:10,Cash,2478.4,4.761904762,123.92,6.3
+740-11-5257,South,Ahmedabad,Normal,Male,Electronic accessories,1979.2,10,989.6,20781.6,2/24/2019,16:44,Cash,19792.0,4.761904762,989.6,7.1
+369-82-2676,West,Kolkata,Normal,Male,Electronic accessories,6052.8,5,1513.2,31777.2,1/15/2019,18:22,Ewallet,30264.0,4.761904762,1513.2,7.8
+563-47-4072,North,Kolkata,Normal,Female,Health and beauty,4464.8,6,1339.44,28128.24,1/22/2019,11:52,Cash,26788.8,4.761904762,1339.44,9.9
+742-04-5161,North,Bangalore,Member,Male,Home and lifestyle,5822.4,10,2911.2,61135.2,2/3/2019,17:24,Cash,58224.0,4.761904762,2911.2,7.3
+149-15-7606,North,Bangalore,Member,Male,Sports and travel,2985.6,9,1343.52,28213.92,3/6/2019,15:31,Ewallet,26870.4,4.761904762,1343.52,5.1
+133-77-3154,East,Mumbai,Member,Male,Fashion accessories,4814.4,4,962.88,20220.48,2/16/2019,18:04,Credit card,19257.6,4.761904762,962.88,9.4
+169-52-4504,North,Lucknow,Normal,Female,Electronic accessories,1255.2,3,188.28,3953.88,3/14/2019,14:13,Credit card,3765.6,4.761904762,188.28,5.8
+250-81-7186,West,Jaipur,Normal,Female,Electronic accessories,7975.2,1,398.76,8373.96,2/27/2019,10:23,Credit card,7975.2,4.761904762,398.76,8.0
+562-12-5430,North,Ahmedabad,Member,Female,Fashion accessories,7052.0,3,1057.8,22213.8,1/18/2019,10:11,Ewallet,21156.0,4.761904762,1057.8,7.9
+816-72-8853,South,Bangalore,Member,Female,Sports and travel,2234.4,5,558.6,11730.6,1/29/2019,15:48,Cash,11172.0,4.761904762,558.6,5.9
+491-38-3499,South,Hyderabad,Member,Male,Fashion accessories,4436.0,1,221.8,4657.8,2/26/2019,17:46,Credit card,4436.0,4.761904762,221.8,4.9
+322-02-2271,North,Delhi,Normal,Female,Sports and travel,3437.6,3,515.64,10828.44,2/3/2019,11:46,Cash,10312.8,4.761904762,515.64,9.3
+842-29-4695,East,Bangalore,Member,Male,Sports and travel,1371.2,7,479.92,10078.32,1/16/2019,12:07,Credit card,9598.4,4.761904762,479.92,7.9
+725-67-2480,North,Ahmedabad,Member,Female,Fashion accessories,4700.0,6,1410.0,29610.0,3/24/2019,18:14,Credit card,28200.0,4.761904762,1410.0,5.9
+641-51-2661,West,Kolkata,Member,Female,Food and beverages,6968.0,10,3484.0,73164.0,2/12/2019,14:45,Credit card,69680.0,4.761904762,3484.0,9.9
+714-02-3114,South,Delhi,Normal,Female,Sports and travel,7904.0,2,790.4,16598.4,2/21/2019,11:39,Cash,15808.0,4.761904762,790.4,7.7
+518-17-2983,South,Chennai,Normal,Female,Fashion accessories,3890.4,4,778.08,16339.68,2/4/2019,15:44,Ewallet,15561.6,4.761904762,778.08,7.6
+779-42-2410,East,Mumbai,Member,Male,Food and beverages,4619.2,3,692.88,14550.48,2/20/2019,13:06,Ewallet,13857.6,4.761904762,692.88,7.7
+190-14-3147,South,Kolkata,Normal,Female,Health and beauty,1437.6,4,287.52,6037.92,2/23/2019,20:43,Ewallet,5750.4,4.761904762,287.52,6.4
+408-66-6712,West,Chennai,Member,Female,Health and beauty,3816.8,6,1145.04,24045.84,2/16/2019,14:19,Ewallet,22900.8,4.761904762,1145.04,4.4
+679-22-6530,South,Pune,Normal,Female,Sports and travel,3249.6,2,324.96,6824.16,1/17/2019,10:01,Credit card,6499.2,4.761904762,324.96,4.1
+588-47-8641,West,Delhi,Member,Male,Fashion accessories,4483.2,10,2241.6,47073.6,1/14/2019,19:30,Ewallet,44832.0,4.761904762,2241.6,4.4
+642-61-4706,West,Lucknow,Member,Male,Food and beverages,7472.0,2,747.2,15691.2,3/30/2019,16:34,Cash,14944.0,4.761904762,747.2,5.5
+576-31-4774,West,Mumbai,Normal,Female,Health and beauty,5872.8,3,880.92,18499.32,3/2/2019,13:10,Ewallet,17618.4,4.761904762,880.92,4.0
+556-41-6224,West,Mumbai,Normal,Male,Health and beauty,2691.2,8,1076.48,22606.08,2/15/2019,17:10,Credit card,21529.6,4.761904762,1076.48,9.3
+811-03-8790,South,Lucknow,Normal,Female,Electronic accessories,3638.4,10,1819.2,38203.2,3/1/2019,10:22,Credit card,36384.0,4.761904762,1819.2,4.8
+242-11-3142,North,Jaipur,Member,Male,Fashion accessories,6701.6,2,670.16,14073.36,2/24/2019,19:57,Cash,13403.2,4.761904762,670.16,4.6
+752-23-3760,South,Chennai,Member,Female,Sports and travel,5126.4,7,1794.24,37679.04,2/19/2019,19:29,Credit card,35884.8,4.761904762,1794.24,7.3
+274-05-5470,West,Hyderabad,Member,Female,Food and beverages,5877.6,4,1175.52,24685.92,2/23/2019,18:30,Cash,23510.4,4.761904762,1175.52,6.0
+648-94-3045,South,Jaipur,Normal,Male,Health and beauty,4716.0,10,2358.0,49518.0,2/7/2019,14:27,Ewallet,47160.0,4.761904762,2358.0,8.1
+130-67-4723,West,Jaipur,Member,Male,Food and beverages,3880.0,6,1164.0,24444.0,1/11/2019,13:57,Ewallet,23280.0,4.761904762,1164.0,9.4
+528-87-5606,East,Lucknow,Member,Female,Electronic accessories,3158.4,1,157.92,3316.32,2/12/2019,19:43,Cash,3158.4,4.761904762,157.92,6.5
+320-85-2052,West,Lucknow,Normal,Female,Sports and travel,2784.8,1,139.24,2924.04,1/14/2019,10:11,Credit card,2784.8,4.761904762,139.24,7.0
+370-96-0655,East,Jaipur,Normal,Female,Fashion accessories,3945.6,6,1183.68,24857.28,1/9/2019,13:46,Ewallet,23673.6,4.761904762,1183.68,7.1
+105-10-6182,West,Lucknow,Member,Male,Fashion accessories,1718.4,2,171.84,3608.64,2/27/2019,12:22,Ewallet,3436.8,4.761904762,171.84,6.6
+510-79-0415,South,Ahmedabad,Member,Female,Sports and travel,1846.4,6,553.92,11632.32,1/24/2019,19:20,Ewallet,11078.4,4.761904762,553.92,4.9
+241-96-5076,North,Mumbai,Member,Female,Home and lifestyle,3928.0,2,392.8,8248.8,1/8/2019,12:58,Credit card,7856.0,4.761904762,392.8,6.4
+767-97-4650,East,Hyderabad,Member,Female,Sports and travel,5186.4,2,518.64,10891.44,1/8/2019,11:59,Credit card,10372.8,4.761904762,518.64,8.0
+648-83-1321,West,Delhi,Member,Male,Home and lifestyle,5084.8,10,2542.4,53390.4,1/16/2019,17:59,Cash,50848.0,4.761904762,2542.4,4.3
+173-57-2300,South,Ahmedabad,Member,Male,Sports and travel,5830.4,2,583.04,12243.84,3/13/2019,12:51,Cash,11660.8,4.761904762,583.04,6.1
+305-03-2383,East,Chennai,Normal,Female,Food and beverages,5368.0,3,805.2,16909.2,2/15/2019,10:36,Cash,16104.0,4.761904762,805.2,7.5
+394-55-6384,West,Kolkata,Member,Female,Sports and travel,5615.2,9,2526.84,53063.64,1/25/2019,13:38,Cash,50536.8,4.761904762,2526.84,6.7
+266-20-6657,South,Lucknow,Member,Male,Food and beverages,4403.2,7,1541.12,32363.52,3/12/2019,19:39,Ewallet,30822.4,4.761904762,1541.12,5.2
+689-05-1884,East,Bangalore,Member,Male,Health and beauty,3890.4,10,1945.2,40849.2,3/4/2019,12:44,Cash,38904.0,4.761904762,1945.2,8.8
+196-01-2849,West,Pune,Member,Female,Fashion accessories,5870.4,7,2054.64,43147.44,2/10/2019,13:56,Cash,41092.8,4.761904762,2054.64,9.5
+372-62-5264,West,Bangalore,Normal,Female,Food and beverages,4208.0,9,1893.6,39765.6,1/16/2019,14:42,Cash,37872.0,4.761904762,1893.6,7.6
+800-09-8606,South,Lucknow,Member,Female,Home and lifestyle,6989.6,5,1747.4,36695.4,1/29/2019,19:45,Cash,34948.0,4.761904762,1747.4,6.6
+182-52-7000,North,Kolkata,Member,Female,Sports and travel,2163.2,4,432.64,9085.44,1/1/2019,20:26,Ewallet,8652.8,4.761904762,432.64,6.9
+826-58-8051,North,Bangalore,Normal,Male,Home and lifestyle,4975.2,4,995.04,20895.84,1/6/2019,19:46,Ewallet,19900.8,4.761904762,995.04,4.3
+868-06-0466,South,Bangalore,Member,Male,Electronic accessories,5566.4,9,2504.88,52602.48,2/19/2019,19:38,Credit card,50097.6,4.761904762,2504.88,7.8
+751-41-9720,West,Ahmedabad,Normal,Male,Home and lifestyle,7800.0,10,3900.0,81900.0,1/12/2019,16:18,Ewallet,78000.0,4.761904762,3900.0,8.0
+626-43-7888,East,Lucknow,Normal,Female,Fashion accessories,4832.8,8,1933.12,40595.52,2/7/2019,12:23,Ewallet,38662.4,4.761904762,1933.12,9.6
+176-64-7711,South,Ahmedabad,Normal,Male,Food and beverages,2585.6,3,387.84,8144.64,3/27/2019,19:11,Credit card,7756.8,4.761904762,387.84,4.3
+191-29-0321,North,Kolkata,Member,Female,Fashion accessories,1581.6,10,790.8,16606.8,2/27/2019,18:57,Credit card,15816.0,4.761904762,790.8,5.0
+729-06-2010,North,Chennai,Member,Male,Health and beauty,6437.6,9,2896.92,60835.32,1/6/2019,11:18,Cash,57938.4,4.761904762,2896.92,9.2
+640-48-5028,East,Kolkata,Member,Female,Home and lifestyle,7071.2,9,3182.04,66822.84,3/2/2019,12:40,Cash,63640.8,4.761904762,3182.04,6.3
+186-79-9562,East,Bangalore,Normal,Male,Health and beauty,5741.6,7,2009.56,42200.76,3/29/2019,14:06,Cash,40191.2,4.761904762,2009.56,8.9
+834-45-5519,West,Hyderabad,Normal,Female,Electronic accessories,3440.0,4,688.0,14448.0,1/31/2019,20:48,Ewallet,13760.0,4.761904762,688.0,7.6
+162-65-8559,East,Ahmedabad,Member,Male,Food and beverages,5518.4,1,275.92,5794.32,1/21/2019,20:13,Cash,5518.4,4.761904762,275.92,4.8
+760-27-5490,East,Pune,Normal,Male,Fashion accessories,1249.6,8,499.84,10496.64,1/20/2019,20:37,Ewallet,9996.8,4.761904762,499.84,9.1
+445-30-9252,West,Hyderabad,Normal,Male,Sports and travel,2056.0,3,308.4,6476.4,1/17/2019,17:59,Ewallet,6168.0,4.761904762,308.4,6.1
+786-94-2700,West,Lucknow,Member,Male,Food and beverages,6449.6,6,1934.88,40632.48,2/28/2019,20:18,Cash,38697.6,4.761904762,1934.88,9.1
+728-88-7867,East,Ahmedabad,Member,Female,Home and lifestyle,6042.4,4,1208.48,25378.08,3/19/2019,15:52,Ewallet,24169.6,4.761904762,1208.48,8.3
+183-21-3799,East,Kolkata,Normal,Female,Electronic accessories,6210.4,9,2794.68,58688.28,2/19/2019,15:14,Ewallet,55893.6,4.761904762,2794.68,7.2
+268-20-3585,South,Hyderabad,Normal,Female,Health and beauty,1108.0,9,498.6,10470.6,2/4/2019,12:50,Ewallet,9972.0,4.761904762,498.6,6.0
+735-32-9839,East,Hyderabad,Member,Male,Fashion accessories,7896.0,8,3158.4,66326.4,1/31/2019,10:36,Ewallet,63168.0,4.761904762,3158.4,8.5
+258-92-7466,North,Mumbai,Normal,Female,Health and beauty,2854.4,5,713.6,14985.6,2/6/2019,18:33,Credit card,14272.0,4.761904762,713.6,6.6
+857-16-3520,East,Bangalore,Member,Female,Fashion accessories,5716.8,7,2000.88,42018.48,3/28/2019,16:06,Ewallet,40017.6,4.761904762,2000.88,4.5
+482-17-1179,West,Mumbai,Member,Male,Electronic accessories,955.2,3,143.28,3008.88,1/19/2019,12:47,Credit card,2865.6,4.761904762,143.28,8.1
+788-21-5741,West,Delhi,Normal,Male,Fashion accessories,3630.4,3,544.56,11435.76,2/17/2019,13:34,Credit card,10891.2,4.761904762,544.56,7.2
+821-14-9046,East,Bangalore,Member,Female,Fashion accessories,1398.4,6,419.52,8809.92,1/18/2019,15:04,Credit card,8390.4,4.761904762,419.52,6.1
+418-05-0656,South,Lucknow,Normal,Female,Fashion accessories,2044.8,7,715.68,15029.28,2/2/2019,20:42,Cash,14313.6,4.761904762,715.68,7.1
+678-79-0726,West,Mumbai,Member,Female,Sports and travel,7250.4,9,3262.68,68516.28,1/18/2019,15:28,Cash,65253.6,4.761904762,3262.68,5.1
+776-68-1096,South,Lucknow,Normal,Male,Home and lifestyle,3529.6,3,529.44,11118.24,3/18/2019,13:45,Credit card,10588.8,4.761904762,529.44,7.9
+592-46-1692,North,Pune,Member,Female,Food and beverages,2941.6,7,1029.56,21620.76,1/11/2019,20:10,Cash,20591.2,4.761904762,1029.56,7.4
+434-35-9162,North,Mumbai,Member,Male,Food and beverages,1867.2,4,373.44,7842.24,2/4/2019,18:53,Ewallet,7468.8,4.761904762,373.44,7.4
+149-14-0304,West,Jaipur,Member,Female,Health and beauty,2280.0,8,912.0,19152.0,2/6/2019,14:24,Cash,18240.0,4.761904762,912.0,6.6
+442-44-6497,East,Ahmedabad,Member,Male,Home and lifestyle,4445.6,3,666.84,14003.64,1/8/2019,11:42,Credit card,13336.8,4.761904762,666.84,5.9
+174-64-0215,South,Pune,Normal,Male,Sports and travel,5579.2,10,2789.6,58581.6,3/5/2019,17:49,Credit card,55792.0,4.761904762,2789.6,8.9
+210-74-9613,East,Mumbai,Normal,Male,Fashion accessories,7780.8,4,1556.16,32679.36,3/16/2019,15:33,Ewallet,31123.2,4.761904762,1556.16,6.8
+299-29-0180,South,Lucknow,Member,Female,Home and lifestyle,4174.4,7,1461.04,30681.84,3/9/2019,10:54,Cash,29220.8,4.761904762,1461.04,9.3
+247-11-2470,West,Jaipur,Member,Female,Fashion accessories,1785.6,4,357.12,7499.52,3/1/2019,16:23,Credit card,7142.4,4.761904762,357.12,4.4
+635-28-5728,West,Chennai,Normal,Male,Health and beauty,4480.0,3,672.0,14112.0,2/28/2019,19:33,Ewallet,13440.0,4.761904762,672.0,4.8
+756-49-0168,North,Lucknow,Member,Male,Fashion accessories,1576.0,1,78.8,1654.8,2/8/2019,11:39,Ewallet,1576.0,4.761904762,78.8,9.5
+438-23-1242,South,Delhi,Normal,Male,Electronic accessories,6070.4,7,2124.64,44617.44,1/24/2019,10:38,Ewallet,42492.8,4.761904762,2124.64,8.9
+238-45-6950,East,Ahmedabad,Member,Male,Food and beverages,4297.6,1,214.88,4512.48,3/1/2019,20:03,Ewallet,4297.6,4.761904762,214.88,6.4
+607-65-2441,North,Lucknow,Member,Male,Health and beauty,6556.0,10,3278.0,68838.0,3/10/2019,12:39,Credit card,65560.0,4.761904762,3278.0,6.0
+386-27-7606,North,Kolkata,Member,Female,Home and lifestyle,6496.0,7,2273.6,47745.6,3/23/2019,15:59,Credit card,45472.0,4.761904762,2273.6,8.1
+137-63-5492,South,Bangalore,Normal,Male,Electronic accessories,4700.8,10,2350.4,49358.4,1/29/2019,14:26,Ewallet,47008.0,4.761904762,2350.4,9.0
+197-77-7132,West,Hyderabad,Member,Male,Electronic accessories,7324.8,8,2929.92,61528.32,1/12/2019,18:22,Ewallet,58598.4,4.761904762,2929.92,6.0
+805-86-0265,West,Hyderabad,Normal,Male,Home and lifestyle,7516.8,9,3382.56,71033.76,3/20/2019,11:32,Cash,67651.2,4.761904762,3382.56,9.8
+733-29-1227,West,Hyderabad,Normal,Male,Home and lifestyle,4448.8,7,1557.08,32698.68,3/23/2019,12:41,Cash,31141.6,4.761904762,1557.08,8.5
+451-73-2711,West,Mumbai,Normal,Male,Food and beverages,6786.4,1,339.32,7125.72,1/14/2019,15:20,Ewallet,6786.4,4.761904762,339.32,8.8
+373-14-0504,North,Lucknow,Member,Female,Sports and travel,5730.4,2,573.04,12033.84,2/12/2019,14:33,Ewallet,11460.8,4.761904762,573.04,8.8
+546-80-2899,North,Mumbai,Member,Male,Home and lifestyle,3015.2,2,301.52,6331.92,2/20/2019,15:29,Ewallet,6030.4,4.761904762,301.52,9.5
+345-68-9016,North,Kolkata,Member,Female,Sports and travel,2533.6,8,1013.44,21282.24,1/2/2019,16:19,Credit card,20268.8,4.761904762,1013.44,5.6
+390-17-5806,East,Delhi,Member,Female,Food and beverages,3073.6,1,153.68,3227.28,2/2/2019,16:33,Cash,3073.6,4.761904762,153.68,8.6
+457-13-1708,South,Chennai,Member,Male,Fashion accessories,5218.4,10,2609.2,54793.2,1/8/2019,19:07,Credit card,52184.0,4.761904762,2609.2,5.2
+664-14-2882,South,Chennai,Member,Female,Home and lifestyle,842.4,5,210.6,4422.6,1/30/2019,14:43,Credit card,4212.0,4.761904762,210.6,5.8
+487-79-6868,West,Mumbai,Member,Female,Home and lifestyle,983.2,9,442.44,9291.24,3/26/2019,19:28,Credit card,8848.8,4.761904762,442.44,8.0
+314-23-4520,South,Hyderabad,Member,Male,Health and beauty,6498.4,7,2274.44,47763.24,1/15/2019,20:44,Cash,45488.8,4.761904762,2274.44,9.0
+210-30-7976,West,Kolkata,Member,Female,Fashion accessories,1785.6,4,357.12,7499.52,3/14/2019,11:16,Ewallet,7142.4,4.761904762,357.12,4.1
+585-86-8361,West,Pune,Normal,Female,Food and beverages,2182.4,5,545.6,11457.6,2/3/2019,10:31,Credit card,10912.0,4.761904762,545.6,8.6
+807-14-7833,North,Ahmedabad,Member,Female,Electronic accessories,1393.6,10,696.8,14632.8,2/22/2019,12:30,Ewallet,13936.0,4.761904762,696.8,7.0
+775-72-1988,South,Pune,Normal,Male,Home and lifestyle,5862.4,5,1465.6,30777.6,1/24/2019,15:05,Ewallet,29312.0,4.761904762,1465.6,8.4
+288-38-3758,North,Delhi,Member,Female,Fashion accessories,6789.6,3,1018.44,21387.24,1/25/2019,18:30,Ewallet,20368.8,4.761904762,1018.44,7.4
+652-43-6591,South,Pune,Normal,Female,Fashion accessories,7783.2,8,3113.28,65378.88,3/9/2019,13:18,Credit card,62265.6,4.761904762,3113.28,6.2
+785-96-0615,North,Lucknow,Member,Female,Electronic accessories,2859.2,8,1143.68,24017.28,2/17/2019,15:28,Ewallet,22873.6,4.761904762,1143.68,4.9
+406-46-7107,West,Kolkata,Normal,Female,Home and lifestyle,7721.6,6,2316.48,48646.08,1/11/2019,11:52,Cash,46329.6,4.761904762,2316.48,4.5
+250-17-5703,West,Delhi,Member,Male,Food and beverages,1508.0,10,754.0,15834.0,2/27/2019,18:24,Ewallet,15080.0,4.761904762,754.0,5.6
+156-95-3964,West,Pune,Normal,Female,Food and beverages,4431.2,4,886.24,18611.04,3/25/2019,15:19,Ewallet,17724.8,4.761904762,886.24,8.0
+842-40-8179,East,Chennai,Member,Female,Food and beverages,6176.0,10,3088.0,64848.0,2/11/2019,10:38,Credit card,61760.0,4.761904762,3088.0,5.6
+525-09-8450,South,Jaipur,Normal,Male,Electronic accessories,5770.4,10,2885.2,60589.2,1/31/2019,15:12,Credit card,57704.0,4.761904762,2885.2,4.2
+410-67-1709,East,Pune,Member,Female,Fashion accessories,5110.4,8,2044.16,42927.36,1/20/2019,17:48,Ewallet,40883.2,4.761904762,2044.16,9.9
+587-73-4862,North,Ahmedabad,Member,Female,Health and beauty,855.2,5,213.8,4489.8,3/26/2019,11:07,Ewallet,4276.0,4.761904762,213.8,7.6
+787-87-2010,North,Ahmedabad,Member,Male,Health and beauty,4440.0,4,888.0,18648.0,1/20/2019,15:48,Credit card,17760.0,4.761904762,888.0,6.6
+593-14-4239,West,Lucknow,Normal,Female,Home and lifestyle,7636.8,8,3054.72,64149.12,3/5/2019,19:40,Ewallet,61094.4,4.761904762,3054.72,4.7
+801-88-0346,East,Pune,Normal,Female,Fashion accessories,6084.8,3,912.72,19167.12,1/5/2019,20:30,Credit card,18254.4,4.761904762,912.72,9.8
+388-76-2555,East,Ahmedabad,Normal,Male,Sports and travel,1095.2,6,328.56,6899.76,2/13/2019,13:59,Cash,6571.2,4.761904762,328.56,6.3
+711-31-1234,East,Ahmedabad,Normal,Female,Electronic accessories,7651.2,4,1530.24,32135.04,3/16/2019,18:51,Cash,30604.8,4.761904762,1530.24,7.9
+886-54-6089,East,Mumbai,Normal,Female,Home and lifestyle,914.4,6,274.32,5760.72,1/15/2019,17:24,Cash,5486.4,4.761904762,274.32,7.7
+707-32-7409,West,Chennai,Member,Female,Sports and travel,7643.2,4,1528.64,32101.44,2/26/2019,11:58,Ewallet,30572.8,4.761904762,1528.64,4.5
+759-98-4285,North,Bangalore,Member,Female,Health and beauty,6869.6,7,2404.36,50491.56,2/27/2019,19:01,Credit card,48087.2,4.761904762,2404.36,8.0
+201-63-8275,North,Hyderabad,Member,Female,Sports and travel,5439.2,7,1903.72,39978.12,2/17/2019,16:50,Ewallet,38074.4,4.761904762,1903.72,5.7
+471-06-8611,East,Mumbai,Normal,Female,Food and beverages,4193.6,1,209.68,4403.28,2/6/2019,10:22,Credit card,4193.6,4.761904762,209.68,6.3
+200-16-5952,West,Kolkata,Member,Male,Food and beverages,5252.0,2,525.2,11029.2,1/17/2019,16:46,Cash,10504.0,4.761904762,525.2,6.0
+120-54-2248,West,Pune,Normal,Female,Food and beverages,2308.8,5,577.2,12121.2,1/22/2019,18:08,Credit card,11544.0,4.761904762,577.2,8.0
+102-77-2261,North,Delhi,Member,Male,Health and beauty,5224.8,7,1828.68,38402.28,3/5/2019,18:02,Credit card,36573.6,4.761904762,1828.68,4.2
+875-31-8302,South,Jaipur,Normal,Male,Sports and travel,7470.4,1,373.52,7843.92,1/3/2019,13:07,Cash,7470.4,4.761904762,373.52,9.6
+102-06-2002,South,Delhi,Member,Male,Sports and travel,2020.0,5,505.0,10605.0,3/20/2019,17:52,Cash,10100.0,4.761904762,505.0,6.1
+457-94-0464,West,Mumbai,Member,Male,Electronic accessories,7029.6,9,3163.32,66429.72,1/31/2019,20:32,Ewallet,63266.4,4.761904762,3163.32,5.6
+629-42-4133,South,Jaipur,Normal,Male,Health and beauty,1744.0,8,697.6,14649.6,2/19/2019,19:24,Cash,13952.0,4.761904762,697.6,8.3
+534-53-3526,North,Lucknow,Normal,Female,Sports and travel,7580.8,4,1516.16,31839.36,2/11/2019,16:06,Ewallet,30323.2,4.761904762,1516.16,7.8
+307-04-2070,West,Lucknow,Member,Female,Fashion accessories,2449.6,1,122.48,2572.08,2/5/2019,14:14,Credit card,2449.6,4.761904762,122.48,4.1
+468-99-7231,East,Bangalore,Normal,Female,Home and lifestyle,3520.8,8,1408.32,29574.72,3/3/2019,17:36,Cash,28166.4,4.761904762,1408.32,8.8
+516-77-6464,North,Lucknow,Member,Female,Health and beauty,812.8,5,203.2,4267.2,2/24/2019,13:08,Ewallet,4064.0,4.761904762,203.2,4.1
+404-91-5964,South,Bangalore,Normal,Male,Electronic accessories,5966.4,7,2088.24,43853.04,2/4/2019,16:09,Credit card,41764.8,4.761904762,2088.24,9.0
+886-77-9084,North,Delhi,Normal,Male,Electronic accessories,5751.2,8,2300.48,48310.08,2/19/2019,11:33,Ewallet,46009.6,4.761904762,2300.48,5.5
+790-38-4466,North,Delhi,Normal,Female,Health and beauty,879.2,5,219.8,4615.8,1/23/2019,10:18,Credit card,4396.0,4.761904762,219.8,9.3
+704-10-4056,East,Lucknow,Member,Male,Health and beauty,4837.6,3,725.64,15238.44,1/14/2019,10:55,Credit card,14512.8,4.761904762,725.64,5.6
+497-37-6538,North,Mumbai,Normal,Male,Sports and travel,4712.8,7,1649.48,34639.08,1/17/2019,15:15,Ewallet,32989.6,4.761904762,1649.48,9.7
+651-96-5970,South,Bangalore,Normal,Male,Fashion accessories,3712.8,1,185.64,3898.44,3/3/2019,20:06,Credit card,3712.8,4.761904762,185.64,4.0
+400-80-4065,South,Delhi,Member,Male,Health and beauty,5484.0,4,1096.8,23032.8,2/15/2019,20:21,Credit card,21936.0,4.761904762,1096.8,9.2
+744-16-7898,North,Mumbai,Normal,Female,Home and lifestyle,7789.6,10,3894.8,81790.8,1/15/2019,13:48,Credit card,77896.0,4.761904762,3894.8,4.9
+263-12-5321,West,Delhi,Member,Male,Electronic accessories,7408.0,7,2592.8,54448.8,2/27/2019,12:52,Credit card,51856.0,4.761904762,2592.8,9.3
+702-72-0487,North,Hyderabad,Normal,Female,Electronic accessories,3728.8,2,372.88,7830.48,2/26/2019,12:28,Credit card,7457.6,4.761904762,372.88,6.6
+605-83-1050,North,Chennai,Normal,Male,Fashion accessories,2174.4,2,217.44,4566.24,3/15/2019,16:26,Ewallet,4348.8,4.761904762,217.44,4.3
+443-60-9639,South,Mumbai,Member,Female,Home and lifestyle,4869.6,1,243.48,5113.08,1/24/2019,13:24,Cash,4869.6,4.761904762,243.48,5.5
+864-24-7918,East,Mumbai,Member,Female,Sports and travel,1959.2,10,979.6,20571.6,2/22/2019,15:15,Cash,19592.0,4.761904762,979.6,8.1
+359-94-5395,North,Lucknow,Normal,Male,Health and beauty,7422.4,1,371.12,7793.52,3/15/2019,10:50,Credit card,7422.4,4.761904762,371.12,9.8
+401-09-4232,South,Pune,Member,Male,Home and lifestyle,6935.2,5,1733.8,36409.8,2/11/2019,18:38,Ewallet,34676.0,4.761904762,1733.8,9.4
+751-15-6198,West,Bangalore,Normal,Male,Sports and travel,1840.8,6,552.24,11597.04,1/12/2019,16:45,Ewallet,11044.8,4.761904762,552.24,7.9
+324-41-6833,West,Hyderabad,Member,Female,Electronic accessories,2416.0,8,966.4,20294.4,3/3/2019,19:30,Ewallet,19328.0,4.761904762,966.4,5.1
+474-33-8305,East,Chennai,Member,Male,Fashion accessories,5391.2,7,1886.92,39625.32,3/23/2019,13:23,Ewallet,37738.4,4.761904762,1886.92,6.9
+759-29-9521,East,Jaipur,Member,Female,Fashion accessories,3916.8,9,1762.56,37013.76,3/4/2019,11:27,Cash,35251.2,4.761904762,1762.56,8.0
+831-81-6575,North,Lucknow,Member,Female,Electronic accessories,6047.2,9,2721.24,57146.04,2/23/2019,11:12,Cash,54424.8,4.761904762,2721.24,8.0
+220-68-6701,East,Bangalore,Normal,Female,Home and lifestyle,6197.6,4,1239.52,26029.92,3/17/2019,16:36,Cash,24790.4,4.761904762,1239.52,4.2
+618-34-8551,East,Kolkata,Normal,Female,Sports and travel,7454.4,2,745.44,15654.24,1/16/2019,18:41,Credit card,14908.8,4.761904762,745.44,8.5
+257-60-7754,West,Ahmedabad,Normal,Female,Electronic accessories,4018.4,4,803.68,16877.28,1/8/2019,17:12,Cash,16073.6,4.761904762,803.68,9.0
+559-61-5987,West,Delhi,Normal,Female,Health and beauty,1420.0,1,71.0,1491.0,1/14/2019,10:38,Cash,1420.0,4.761904762,71.0,8.6
+189-55-2313,South,Mumbai,Normal,Female,Fashion accessories,4974.4,10,2487.2,52231.2,1/31/2019,10:33,Ewallet,49744.0,4.761904762,2487.2,6.0
+565-91-4567,East,Delhi,Normal,Male,Health and beauty,860.0,8,344.0,7224.0,3/15/2019,14:38,Ewallet,6880.0,4.761904762,344.0,6.2
+380-60-5336,North,Ahmedabad,Normal,Female,Electronic accessories,3220.8,10,1610.4,33818.4,2/24/2019,18:06,Credit card,32208.0,4.761904762,1610.4,5.0
+815-04-6282,North,Jaipur,Member,Female,Sports and travel,5197.6,5,1299.4,27287.4,2/8/2019,12:52,Credit card,25988.0,4.761904762,1299.4,6.5
+674-56-6360,North,Mumbai,Normal,Male,Electronic accessories,7612.0,1,380.6,7992.6,3/22/2019,14:00,Cash,7612.0,4.761904762,380.6,6.0
+778-34-2523,South,Chennai,Member,Female,Electronic accessories,3889.6,8,1555.84,32672.64,1/24/2019,10:57,Cash,31116.8,4.761904762,1555.84,5.0
+499-27-7781,North,Kolkata,Normal,Female,Food and beverages,4256.8,8,1702.72,35757.12,3/14/2019,16:45,Ewallet,34054.4,4.761904762,1702.72,5.0
+477-59-2456,West,Pune,Normal,Female,Fashion accessories,3635.2,7,1272.32,26718.72,1/23/2019,11:15,Cash,25446.4,4.761904762,1272.32,9.2
+832-51-6761,South,Hyderabad,Normal,Male,Food and beverages,2710.4,8,1084.16,22767.36,1/19/2019,20:29,Ewallet,21683.2,4.761904762,1084.16,9.6
+869-11-3082,East,Jaipur,Member,Male,Health and beauty,7692.8,4,1538.56,32309.76,1/27/2019,20:03,Credit card,30771.2,4.761904762,1538.56,8.4
+190-59-3964,South,Hyderabad,Member,Male,Food and beverages,3772.8,5,943.2,19807.2,2/3/2019,14:35,Credit card,18864.0,4.761904762,943.2,6.0
+366-43-6862,West,Jaipur,Normal,Male,Electronic accessories,4231.2,4,846.24,17771.04,3/25/2019,16:32,Ewallet,16924.8,4.761904762,846.24,6.7
+186-43-8965,South,Lucknow,Member,Female,Home and lifestyle,3814.4,2,381.44,8010.24,2/24/2019,10:10,Credit card,7628.8,4.761904762,381.44,4.1
+784-21-9238,South,Delhi,Member,Male,Sports and travel,813.6,1,40.68,854.28,2/7/2019,14:15,Cash,813.6,4.761904762,40.68,5.9
+276-75-6884,South,Pune,Normal,Female,Health and beauty,5496.8,3,824.52,17314.92,3/4/2019,10:05,Cash,16490.4,4.761904762,824.52,8.7
+109-86-4363,North,Pune,Member,Female,Sports and travel,4806.4,7,1682.24,35327.04,2/14/2019,11:36,Credit card,33644.8,4.761904762,1682.24,4.5
+569-76-2760,South,Pune,Member,Female,Sports and travel,1760.8,4,352.16,7395.36,1/29/2019,18:15,Credit card,7043.2,4.761904762,352.16,6.6
+222-42-0244,South,Chennai,Member,Female,Health and beauty,5768.8,9,2595.96,54515.16,1/28/2019,13:53,Credit card,51919.2,4.761904762,2595.96,7.7
+760-53-9233,East,Pune,Member,Male,Fashion accessories,3302.4,3,495.36,10402.56,3/26/2019,18:37,Credit card,9907.2,4.761904762,495.36,8.5
+538-22-0304,West,Pune,Normal,Male,Electronic accessories,5196.0,10,2598.0,54558.0,3/24/2019,18:27,Cash,51960.0,4.761904762,2598.0,5.2
+416-17-9926,East,Ahmedabad,Member,Female,Electronic accessories,5937.6,10,2968.8,62344.8,1/1/2019,14:42,Credit card,59376.0,4.761904762,2968.8,4.3
+237-44-6163,South,Mumbai,Normal,Male,Electronic accessories,844.8,8,337.92,7096.32,1/24/2019,17:43,Cash,6758.4,4.761904762,337.92,7.6
+636-17-0325,West,Pune,Normal,Male,Health and beauty,5005.6,4,1001.12,21023.52,2/25/2019,18:37,Cash,20022.4,4.761904762,1001.12,9.5
+343-75-9322,North,Jaipur,Member,Female,Sports and travel,948.0,8,379.2,7963.2,1/9/2019,16:34,Cash,7584.0,4.761904762,379.2,4.1
+528-14-9470,West,Kolkata,Member,Male,Health and beauty,7304.0,1,365.2,7669.2,2/14/2019,14:42,Ewallet,7304.0,4.761904762,365.2,9.2
+427-45-9297,South,Pune,Member,Female,Home and lifestyle,3258.4,7,1140.44,23949.24,3/12/2019,11:01,Ewallet,22808.8,4.761904762,1140.44,5.4
+807-34-3742,North,Mumbai,Normal,Male,Fashion accessories,4190.4,1,209.52,4399.92,3/26/2019,19:44,Cash,4190.4,4.761904762,209.52,5.8
+288-62-1085,South,Chennai,Member,Male,Fashion accessories,3083.2,5,770.8,16186.8,1/9/2019,13:34,Ewallet,15416.0,4.761904762,770.8,5.6
+670-71-7306,West,Chennai,Normal,Male,Sports and travel,3570.4,6,1071.12,22493.52,1/2/2019,20:08,Credit card,21422.4,4.761904762,1071.12,5.1
+660-29-7083,South,Bangalore,Normal,Male,Electronic accessories,4469.6,10,2234.8,46930.8,1/15/2019,15:01,Cash,44696.0,4.761904762,2234.8,5.8
+271-77-8740,East,Delhi,Member,Female,Sports and travel,2337.6,6,701.28,14726.88,1/1/2019,11:40,Ewallet,14025.6,4.761904762,701.28,5.0
+497-36-0989,East,Delhi,Normal,Male,Fashion accessories,4155.2,3,623.28,13088.88,2/15/2019,15:21,Cash,12465.6,4.761904762,623.28,7.9
+291-59-1384,West,Ahmedabad,Normal,Male,Electronic accessories,4824.0,1,241.2,5065.2,2/28/2019,17:38,Cash,4824.0,4.761904762,241.2,6.0
+860-73-6466,East,Ahmedabad,Member,Female,Sports and travel,3157.6,2,315.76,6630.96,3/2/2019,16:16,Credit card,6315.2,4.761904762,315.76,5.0
+549-23-9016,North,Pune,Member,Female,Food and beverages,1189.6,2,118.96,2498.16,2/13/2019,18:15,Credit card,2379.2,4.761904762,118.96,8.9
+896-34-0956,East,Kolkata,Normal,Male,Fashion accessories,1705.6,1,85.28,1790.88,1/26/2019,12:43,Cash,1705.6,4.761904762,85.28,5.9
+804-38-3935,East,Jaipur,Member,Male,Electronic accessories,7502.4,3,1125.36,23632.56,1/30/2019,11:32,Credit card,22507.2,4.761904762,1125.36,5.9
+585-90-0249,South,Ahmedabad,Member,Male,Electronic accessories,5860.8,1,293.04,6153.84,1/27/2019,18:08,Ewallet,5860.8,4.761904762,293.04,9.7
+862-29-5914,East,Pune,Normal,Female,Sports and travel,1790.4,1,89.52,1879.92,1/30/2019,17:08,Credit card,1790.4,4.761904762,89.52,8.6
+845-94-6841,East,Hyderabad,Member,Female,Food and beverages,5830.4,9,2623.68,55097.28,1/8/2019,19:38,Cash,52473.6,4.761904762,2623.68,4.0
+125-45-2293,West,Mumbai,Normal,Female,Fashion accessories,7928.0,6,2378.4,49946.4,1/19/2019,13:11,Cash,47568.0,4.761904762,2378.4,4.2
+843-73-4724,South,Bangalore,Normal,Male,Fashion accessories,5928.0,1,296.4,6224.4,1/25/2019,11:05,Cash,5928.0,4.761904762,296.4,9.2
+409-33-9708,West,Hyderabad,Normal,Female,Fashion accessories,7878.4,2,787.84,16544.64,2/19/2019,10:12,Ewallet,15756.8,4.761904762,787.84,9.2
+658-66-3967,South,Pune,Normal,Male,Health and beauty,4255.2,7,1489.32,31275.72,1/14/2019,15:42,Ewallet,29786.4,4.761904762,1489.32,5.0
+866-70-2814,East,Pune,Normal,Female,Electronic accessories,4223.2,10,2111.6,44343.6,2/25/2019,11:58,Ewallet,42232.0,4.761904762,2111.6,10.0
+160-22-2687,South,Kolkata,Member,Female,Health and beauty,7676.0,5,1919.0,40299.0,1/23/2019,14:21,Ewallet,38380.0,4.761904762,1919.0,8.8
+895-03-6665,East,Chennai,Normal,Female,Fashion accessories,2920.8,9,1314.36,27601.56,2/16/2019,10:52,Cash,26287.2,4.761904762,1314.36,4.2
+770-42-8960,West,Ahmedabad,Normal,Male,Food and beverages,1689.6,8,675.84,14192.64,1/1/2019,19:31,Cash,13516.8,4.761904762,675.84,6.3
+748-45-2862,South,Kolkata,Member,Female,Home and lifestyle,2264.8,4,452.96,9512.16,3/7/2019,18:35,Cash,9059.2,4.761904762,452.96,8.2
+234-36-2483,West,Chennai,Normal,Male,Health and beauty,4607.2,6,1382.16,29025.36,2/15/2019,13:51,Cash,27643.2,4.761904762,1382.16,5.1
+316-66-3011,East,Hyderabad,Member,Female,Food and beverages,3810.4,9,1714.68,36008.28,1/23/2019,12:35,Cash,34293.6,4.761904762,1714.68,5.0
+848-95-6252,West,Kolkata,Member,Female,Home and lifestyle,6901.6,1,345.08,7246.68,2/20/2019,13:24,Ewallet,6901.6,4.761904762,345.08,7.0
+840-76-5966,West,Ahmedabad,Member,Male,Sports and travel,1020.8,2,102.08,2143.68,1/8/2019,18:06,Ewallet,2041.6,4.761904762,102.08,7.8
+152-03-4217,South,Jaipur,Normal,Female,Home and lifestyle,902.4,9,406.08,8527.68,3/17/2019,11:55,Credit card,8121.6,4.761904762,406.08,4.3
+533-66-5566,North,Ahmedabad,Normal,Female,Home and lifestyle,4085.6,7,1429.96,30029.16,1/12/2019,11:42,Cash,28599.2,4.761904762,1429.96,7.0
+124-31-1458,South,Lucknow,Member,Female,Electronic accessories,6367.2,3,955.08,20056.68,1/8/2019,14:30,Cash,19101.6,4.761904762,955.08,6.6
+176-78-1170,West,Mumbai,Member,Male,Health and beauty,2704.8,3,405.72,8520.12,1/26/2019,15:11,Ewallet,8114.4,4.761904762,405.72,7.3
+361-59-0574,South,Lucknow,Member,Male,Sports and travel,7242.4,8,2896.96,60836.16,3/15/2019,14:48,Credit card,57939.2,4.761904762,2896.96,6.5
+101-81-4070,West,Hyderabad,Member,Female,Health and beauty,5025.6,2,502.56,10553.76,1/17/2019,12:36,Ewallet,10051.2,4.761904762,502.56,4.9
+631-34-1880,South,Chennai,Member,Male,Food and beverages,1944.8,3,291.72,6126.12,1/8/2019,19:09,Credit card,5834.4,4.761904762,291.72,4.3
+852-82-2749,South,Lucknow,Normal,Male,Sports and travel,5167.2,4,1033.44,21702.24,1/6/2019,13:35,Ewallet,20668.8,4.761904762,1033.44,9.3
+873-14-6353,South,Mumbai,Member,Male,Food and beverages,1985.6,7,694.96,14594.16,2/16/2019,10:33,Credit card,13899.2,4.761904762,694.96,7.1
+584-66-4073,East,Jaipur,Normal,Male,Fashion accessories,4520.0,1,226.0,4746.0,3/13/2019,15:45,Ewallet,4520.0,4.761904762,226.0,9.6
+544-55-9589,North,Jaipur,Member,Female,Electronic accessories,1714.4,10,857.2,18001.2,1/28/2019,11:51,Cash,17144.0,4.761904762,857.2,6.2
+166-19-2553,East,Lucknow,Member,Male,Sports and travel,7124.8,6,2137.44,44886.24,1/18/2019,17:26,Cash,42748.8,4.761904762,2137.44,9.9
+737-88-5876,South,Delhi,Member,Male,Home and lifestyle,1863.2,4,372.64,7825.44,3/19/2019,11:52,Credit card,7452.8,4.761904762,372.64,5.9
+154-87-7367,West,Mumbai,Normal,Male,Home and lifestyle,5220.8,8,2088.32,43854.72,3/15/2019,14:04,Ewallet,41766.4,4.761904762,2088.32,6.3
+885-56-0389,North,Lucknow,Member,Male,Fashion accessories,4188.0,1,209.4,4397.4,2/12/2019,17:49,Cash,4188.0,4.761904762,209.4,4.0
+608-05-3804,North,Bangalore,Member,Male,Electronic accessories,3180.0,1,159.0,3339.0,2/25/2019,20:19,Cash,3180.0,4.761904762,159.0,6.1
+448-61-3783,West,Lucknow,Normal,Female,Electronic accessories,7201.6,8,2880.64,60493.44,3/21/2019,16:08,Credit card,57612.8,4.761904762,2880.64,4.5
+761-49-0439,West,Mumbai,Member,Female,Electronic accessories,968.0,8,387.2,8131.2,1/19/2019,10:17,Ewallet,7744.0,4.761904762,387.2,8.6
+490-95-0021,East,Lucknow,Member,Female,Food and beverages,2656.8,10,1328.4,27896.4,1/8/2019,14:25,Ewallet,26568.0,4.761904762,1328.4,6.0
+115-38-7388,West,Lucknow,Member,Female,Fashion accessories,814.4,8,325.76,6840.96,3/30/2019,12:51,Credit card,6515.2,4.761904762,325.76,9.5
+311-13-6971,North,Lucknow,Member,Male,Sports and travel,2559.2,10,1279.6,26871.6,2/20/2019,15:18,Credit card,25592.0,4.761904762,1279.6,9.9
+291-55-6563,North,Chennai,Member,Female,Home and lifestyle,2753.6,6,826.08,17347.68,3/30/2019,12:45,Ewallet,16521.6,4.761904762,826.08,7.5
+548-48-3156,South,Kolkata,Member,Female,Food and beverages,6667.2,2,666.72,14001.12,3/19/2019,13:37,Cash,13334.4,4.761904762,666.72,7.6
+460-93-5834,West,Bangalore,Normal,Male,Sports and travel,3646.4,7,1276.24,26801.04,1/13/2019,10:03,Cash,25524.8,4.761904762,1276.24,5.0
+325-89-4209,North,Pune,Member,Male,Food and beverages,7032.0,1,351.6,7383.6,2/5/2019,19:42,Ewallet,7032.0,4.761904762,351.6,6.7
+884-80-6021,North,Jaipur,Member,Female,Electronic accessories,5877.6,10,2938.8,61714.8,3/23/2019,13:14,Ewallet,58776.0,4.761904762,2938.8,9.5
+137-74-8729,South,Hyderabad,Normal,Female,Fashion accessories,975.2,8,390.08,8191.68,3/13/2019,12:47,Ewallet,7801.6,4.761904762,390.08,6.8
+880-46-5796,West,Chennai,Member,Male,Sports and travel,6153.6,10,3076.8,64612.8,3/17/2019,19:53,Ewallet,61536.0,4.761904762,3076.8,5.6
+389-70-2397,West,Delhi,Normal,Female,Health and beauty,6692.8,5,1673.2,35137.2,2/21/2019,10:26,Cash,33464.0,4.761904762,1673.2,7.2
+114-35-5271,South,Bangalore,Normal,Female,Electronic accessories,4632.8,8,1853.12,38915.52,2/7/2019,15:06,Cash,37062.4,4.761904762,1853.12,8.1
+607-76-6216,East,Mumbai,Member,Female,Fashion accessories,7399.2,5,1849.8,38845.8,3/2/2019,16:35,Credit card,36996.0,4.761904762,1849.8,8.6
+715-20-1673,East,Ahmedabad,Normal,Male,Electronic accessories,2270.4,5,567.6,11919.6,3/6/2019,20:57,Cash,11352.0,4.761904762,567.6,9.4
+811-35-1094,East,Bangalore,Member,Male,Electronic accessories,4036.0,6,1210.8,25426.8,2/6/2019,15:16,Credit card,24216.0,4.761904762,1210.8,8.9
+699-88-1972,East,Ahmedabad,Normal,Male,Health and beauty,7932.8,8,3173.12,66635.52,1/28/2019,17:47,Credit card,63462.4,4.761904762,3173.12,4.2
+781-84-8059,North,Lucknow,Normal,Male,Fashion accessories,4859.2,7,1700.72,35715.12,1/18/2019,16:23,Ewallet,34014.4,4.761904762,1700.72,5.0
+409-49-6995,North,Kolkata,Member,Female,Food and beverages,3781.6,6,1134.48,23824.08,2/5/2019,10:17,Cash,22689.6,4.761904762,1134.48,8.8
+725-54-0677,North,Mumbai,Member,Male,Health and beauty,6848.0,7,2396.8,50332.8,3/2/2019,13:50,Cash,47936.0,4.761904762,2396.8,5.3
+146-09-5432,South,Chennai,Member,Male,Food and beverages,2803.2,9,1261.44,26490.24,2/9/2019,19:17,Ewallet,25228.8,4.761904762,1261.44,4.6
+377-79-7592,South,Pune,Member,Female,Electronic accessories,3587.2,9,1614.24,33899.04,1/14/2019,14:00,Credit card,32284.8,4.761904762,1614.24,7.5
+509-10-0516,South,Chennai,Normal,Male,Home and lifestyle,3677.6,4,735.52,15445.92,2/9/2019,12:02,Ewallet,14710.4,4.761904762,735.52,5.1
+595-94-9924,West,Chennai,Member,Female,Health and beauty,2218.4,5,554.6,11646.6,3/26/2019,20:21,Credit card,11092.0,4.761904762,554.6,4.2
+865-41-9075,North,Hyderabad,Normal,Male,Food and beverages,922.4,7,322.84,6779.64,1/28/2019,17:35,Cash,6456.8,4.761904762,322.84,8.1
+545-07-8534,North,Mumbai,Normal,Female,Health and beauty,4665.6,2,466.56,9797.76,2/14/2019,12:42,Ewallet,9331.2,4.761904762,466.56,6.0
+118-62-1812,West,Hyderabad,Member,Female,Home and lifestyle,6270.4,4,1254.08,26335.68,3/24/2019,17:56,Cash,25081.6,4.761904762,1254.08,7.9
+450-42-3339,South,Mumbai,Normal,Male,Health and beauty,6768.8,10,3384.4,71072.4,2/9/2019,18:58,Credit card,67688.0,4.761904762,3384.4,8.8
+851-98-3555,West,Ahmedabad,Normal,Female,Health and beauty,6630.4,5,1657.6,34809.6,3/24/2019,14:08,Credit card,33152.0,4.761904762,1657.6,6.6
+186-71-5196,East,Bangalore,Member,Female,Food and beverages,6363.2,2,636.32,13362.72,3/27/2019,16:30,Ewallet,12726.4,4.761904762,636.32,6.2
+624-01-8356,South,Jaipur,Normal,Female,Home and lifestyle,3920.8,10,1960.4,41168.4,1/27/2019,10:44,Credit card,39208.0,4.761904762,1960.4,4.2
+313-66-9943,North,Lucknow,Member,Female,Food and beverages,2332.0,3,349.8,7345.8,3/27/2019,20:29,Credit card,6996.0,4.761904762,349.8,7.3
+151-27-8496,East,Lucknow,Normal,Female,Electronic accessories,4490.4,4,898.08,18859.68,1/19/2019,11:43,Ewallet,17961.6,4.761904762,898.08,8.6
+453-33-6436,West,Bangalore,Normal,Female,Home and lifestyle,7449.6,8,2979.84,62576.64,2/7/2019,10:09,Cash,59596.8,4.761904762,2979.84,6.8
+522-57-8364,East,Lucknow,Member,Male,Fashion accessories,4107.2,8,1642.88,34500.48,1/31/2019,10:00,Ewallet,32857.6,4.761904762,1642.88,7.6
+459-45-2396,West,Jaipur,Member,Female,Food and beverages,7968.0,3,1195.2,25099.2,2/25/2019,18:45,Cash,23904.0,4.761904762,1195.2,5.8
+717-96-4189,South,Chennai,Normal,Female,Electronic accessories,2839.2,6,851.76,17886.96,2/2/2019,12:40,Cash,17035.2,4.761904762,851.76,4.1
+722-13-2115,East,Chennai,Member,Male,Sports and travel,3428.0,1,171.4,3599.4,3/14/2019,15:36,Credit card,3428.0,4.761904762,171.4,9.3
+749-81-8133,South,Chennai,Normal,Female,Fashion accessories,7573.6,4,1514.72,31809.12,3/11/2019,12:04,Cash,30294.4,4.761904762,1514.72,6.8
+777-67-2495,West,Lucknow,Normal,Male,Home and lifestyle,5517.6,3,827.64,17380.44,2/22/2019,11:26,Ewallet,16552.8,4.761904762,827.64,8.7
+636-98-3364,East,Pune,Member,Female,Electronic accessories,2100.8,3,315.12,6617.52,3/2/2019,12:36,Ewallet,6302.4,4.761904762,315.12,6.3
+246-55-6923,South,Chennai,Member,Female,Home and lifestyle,2863.2,9,1288.44,27057.24,3/10/2019,15:06,Credit card,25768.8,4.761904762,1288.44,5.1
+181-82-6255,North,Hyderabad,Normal,Female,Home and lifestyle,1309.6,6,392.88,8250.48,2/8/2019,10:58,Cash,7857.6,4.761904762,392.88,7.0
+838-02-1821,East,Jaipur,Member,Female,Home and lifestyle,1018.4,2,101.84,2138.64,2/22/2019,12:10,Credit card,2036.8,4.761904762,101.84,5.2
+887-42-0517,North,Chennai,Normal,Female,Sports and travel,6651.2,7,2327.92,48886.32,1/10/2019,10:31,Credit card,46558.4,4.761904762,2327.92,6.6
+457-12-0244,South,Delhi,Member,Female,Sports and travel,2817.6,6,845.28,17750.88,3/14/2019,13:49,Ewallet,16905.6,4.761904762,845.28,6.5
+226-34-0034,South,Pune,Normal,Female,Electronic accessories,1102.4,4,220.48,4630.08,1/10/2019,11:10,Ewallet,4409.6,4.761904762,220.48,9.0
+321-49-7382,West,Jaipur,Member,Male,Sports and travel,7064.8,1,353.24,7418.04,2/15/2019,17:38,Credit card,7064.8,4.761904762,353.24,5.2
+397-25-8725,South,Pune,Member,Female,Health and beauty,3169.6,9,1426.32,29952.72,1/13/2019,17:54,Credit card,28526.4,4.761904762,1426.32,6.8
+431-66-2305,East,Lucknow,Normal,Female,Electronic accessories,7060.0,9,3177.0,66717.0,2/15/2019,20:51,Credit card,63540.0,4.761904762,3177.0,7.6
+825-94-5922,East,Chennai,Normal,Male,Sports and travel,2024.8,2,202.48,4252.08,3/2/2019,19:26,Ewallet,4049.6,4.761904762,202.48,7.2
+641-62-7288,North,Mumbai,Normal,Male,Home and lifestyle,7993.6,6,2398.08,50359.68,3/24/2019,13:33,Ewallet,47961.6,4.761904762,2398.08,7.1
+756-93-1854,West,Chennai,Member,Female,Fashion accessories,6668.0,2,666.8,14002.8,2/2/2019,14:05,Credit card,13336.0,4.761904762,666.8,9.5
+243-55-8457,West,Hyderabad,Normal,Female,Food and beverages,5955.2,10,2977.6,62529.6,2/27/2019,11:40,Ewallet,59552.0,4.761904762,2977.6,5.1
+458-10-8612,South,Hyderabad,Normal,Male,Health and beauty,5126.4,7,1794.24,37679.04,1/20/2019,12:27,Ewallet,35884.8,4.761904762,1794.24,7.6
+501-61-1753,East,Bangalore,Normal,Female,Home and lifestyle,5052.0,6,1515.6,31827.6,1/3/2019,20:24,Ewallet,30312.0,4.761904762,1515.6,9.8
+235-06-8510,North,Bangalore,Member,Male,Home and lifestyle,6857.6,3,1028.64,21601.44,1/24/2019,20:59,Ewallet,20572.8,4.761904762,1028.64,5.1
+433-08-7822,East,Hyderabad,Normal,Female,Health and beauty,6311.2,7,2208.92,46387.32,1/5/2019,19:48,Ewallet,44178.4,4.761904762,2208.92,7.5
+361-85-2571,West,Bangalore,Normal,Female,Sports and travel,7158.4,5,1789.6,37581.6,3/30/2019,10:18,Cash,35792.0,4.761904762,1789.6,7.4
+131-70-8179,East,Chennai,Member,Female,Health and beauty,7367.2,3,1105.08,23206.68,2/17/2019,16:27,Cash,22101.6,4.761904762,1105.08,4.2
+500-02-2261,East,Ahmedabad,Normal,Female,Food and beverages,4583.2,6,1374.96,28874.16,3/21/2019,17:04,Ewallet,27499.2,4.761904762,1374.96,5.9
+720-72-2436,East,Jaipur,Normal,Male,Food and beverages,5321.6,4,1064.32,22350.72,3/2/2019,18:14,Ewallet,21286.4,4.761904762,1064.32,6.9
+702-83-5291,East,Hyderabad,Member,Male,Fashion accessories,7985.6,9,3593.52,75463.92,3/27/2019,10:43,Cash,71870.4,4.761904762,3593.52,6.6
+809-69-9497,West,Mumbai,Normal,Female,Home and lifestyle,3654.4,10,1827.2,38371.2,1/19/2019,19:30,Ewallet,36544.0,4.761904762,1827.2,5.7
+449-16-6770,East,Chennai,Normal,Male,Health and beauty,4063.2,5,1015.8,21331.8,2/19/2019,14:53,Credit card,20316.0,4.761904762,1015.8,5.3
+333-23-2632,North,Delhi,Member,Male,Health and beauty,806.4,7,282.24,5927.04,3/28/2019,20:14,Cash,5644.8,4.761904762,282.24,4.2
+489-82-1237,West,Lucknow,Normal,Female,Electronic accessories,7510.4,7,2628.64,55201.44,1/5/2019,11:51,Credit card,52572.8,4.761904762,2628.64,7.3
+859-97-6048,South,Mumbai,Member,Male,Electronic accessories,6740.0,2,674.0,14154.0,3/26/2019,14:13,Credit card,13480.0,4.761904762,674.0,5.3
+676-10-2200,North,Jaipur,Member,Male,Fashion accessories,4302.4,1,215.12,4517.52,2/3/2019,20:13,Ewallet,4302.4,4.761904762,215.12,4.7
+373-88-1424,East,Jaipur,Member,Male,Home and lifestyle,2864.8,5,716.2,15040.2,2/6/2019,18:44,Ewallet,14324.0,4.761904762,716.2,7.9
+365-16-4334,South,Hyderabad,Normal,Female,Food and beverages,2114.4,8,845.76,17760.96,2/24/2019,14:26,Ewallet,16915.2,4.761904762,845.76,8.9
+503-21-4385,West,Pune,Member,Male,Health and beauty,3192.8,3,478.92,10057.32,2/21/2019,12:40,Ewallet,9578.4,4.761904762,478.92,9.3
+305-89-2768,West,Chennai,Member,Female,Home and lifestyle,1752.0,3,262.8,5518.8,1/9/2019,18:43,Ewallet,5256.0,4.761904762,262.8,4.7
+574-80-1489,South,Pune,Member,Female,Food and beverages,5028.0,4,1005.6,21117.6,2/25/2019,13:22,Ewallet,20112.0,4.761904762,1005.6,8.7
+784-08-0310,South,Lucknow,Member,Female,Food and beverages,1683.2,4,336.64,7069.44,1/13/2019,13:58,Cash,6732.8,4.761904762,336.64,7.6
+200-40-6154,West,Hyderabad,Member,Male,Home and lifestyle,5272.8,6,1581.84,33218.64,2/9/2019,11:45,Cash,31636.8,4.761904762,1581.84,5.7
+846-10-0341,North,Chennai,Normal,Female,Fashion accessories,3405.6,7,1191.96,25031.16,1/6/2019,11:51,Cash,23839.2,4.761904762,1191.96,6.8
+577-34-7579,West,Hyderabad,Member,Male,Food and beverages,4039.2,9,1817.64,38170.44,1/10/2019,17:16,Cash,36352.8,4.761904762,1817.64,5.4
+430-02-3888,West,Hyderabad,Normal,Male,Electronic accessories,3681.6,6,1104.48,23194.08,2/7/2019,15:55,Cash,22089.6,4.761904762,1104.48,7.1
+867-47-1948,East,Bangalore,Normal,Female,Home and lifestyle,1264.0,10,632.0,13272.0,1/9/2019,12:07,Cash,12640.0,4.761904762,632.0,7.8
+384-59-6655,North,Pune,Member,Female,Food and beverages,7892.8,9,3551.76,74586.96,2/19/2019,15:07,Cash,71035.2,4.761904762,3551.76,8.4
+256-58-3609,West,Mumbai,Member,Male,Fashion accessories,7358.4,1,367.92,7726.32,3/18/2019,15:29,Cash,7358.4,4.761904762,367.92,9.8
+324-92-3863,North,Chennai,Member,Male,Electronic accessories,1671.2,2,167.12,3509.52,2/5/2019,18:45,Cash,3342.4,4.761904762,167.12,9.8
+593-08-5916,East,Ahmedabad,Normal,Female,Fashion accessories,1240.0,1,62.0,1302.0,3/19/2019,15:23,Credit card,1240.0,4.761904762,62.0,7.4
+364-34-2972,East,Hyderabad,Member,Male,Electronic accessories,7745.6,3,1161.84,24398.64,3/30/2019,20:37,Cash,23236.8,4.761904762,1161.84,6.7
+794-42-3736,North,Chennai,Normal,Male,Food and beverages,2666.4,2,266.64,5599.44,1/26/2019,14:41,Credit card,5332.8,4.761904762,266.64,6.4
+172-42-8274,East,Jaipur,Normal,Female,Electronic accessories,3061.6,2,306.16,6429.36,3/2/2019,18:18,Credit card,6123.2,4.761904762,306.16,5.8
+558-60-5016,South,Hyderabad,Normal,Female,Home and lifestyle,2664.0,9,1198.8,25174.8,3/4/2019,15:27,Ewallet,23976.0,4.761904762,1198.8,7.2
+195-06-0432,North,Jaipur,Member,Male,Home and lifestyle,6480.8,3,972.12,20414.52,1/13/2019,12:55,Credit card,19442.4,4.761904762,972.12,9.3
+605-03-2706,West,Pune,Normal,Female,Health and beauty,1264.0,3,189.6,3981.6,3/25/2019,18:02,Cash,3792.0,4.761904762,189.6,9.5
+214-30-2776,South,Lucknow,Member,Female,Electronic accessories,2759.2,5,689.8,14485.8,3/11/2019,19:44,Credit card,13796.0,4.761904762,689.8,9.0
+746-04-1077,West,Hyderabad,Member,Female,Food and beverages,6770.4,10,3385.2,71089.2,1/1/2019,11:36,Credit card,67704.0,4.761904762,3385.2,9.0
+448-34-8700,North,Hyderabad,Member,Male,Home and lifestyle,2952.8,7,1033.48,21703.08,2/10/2019,13:51,Ewallet,20669.6,4.761904762,1033.48,6.7
+452-04-8808,West,Lucknow,Normal,Male,Electronic accessories,6966.4,7,2438.24,51203.04,1/26/2019,15:17,Cash,48764.8,4.761904762,2438.24,5.5
+531-56-4728,North,Mumbai,Normal,Male,Home and lifestyle,6406.4,3,960.96,20180.16,2/11/2019,15:29,Cash,19219.2,4.761904762,960.96,5.4
+744-82-9138,North,Hyderabad,Normal,Male,Fashion accessories,6890.4,2,689.04,14469.84,2/7/2019,17:59,Cash,13780.8,4.761904762,689.04,8.2
+883-69-1285,South,Pune,Member,Male,Fashion accessories,3993.6,2,399.36,8386.56,3/6/2019,11:55,Credit card,7987.2,4.761904762,399.36,7.0
+221-25-5073,West,Delhi,Normal,Female,Food and beverages,5972.8,4,1194.56,25085.76,3/4/2019,10:39,Cash,23891.2,4.761904762,1194.56,8.5
+518-71-6847,North,Jaipur,Member,Male,Food and beverages,2128.0,6,638.4,13406.4,2/26/2019,15:10,Ewallet,12768.0,4.761904762,638.4,4.9
+156-20-0370,North,Mumbai,Normal,Female,Electronic accessories,2036.0,1,101.8,2137.8,3/10/2019,18:10,Credit card,2036.0,4.761904762,101.8,5.1
+151-33-7434,East,Bangalore,Normal,Female,Food and beverages,5421.6,1,271.08,5692.68,2/4/2019,20:43,Credit card,5421.6,4.761904762,271.08,6.5
+728-47-9078,North,Pune,Member,Male,Food and beverages,4767.2,4,953.44,20022.24,1/19/2019,12:46,Cash,19068.8,4.761904762,953.44,9.8
+809-46-1866,East,Bangalore,Normal,Male,Health and beauty,4652.0,4,930.4,19538.4,1/23/2019,17:44,Cash,18608.0,4.761904762,930.4,8.4
+139-32-4183,North,Kolkata,Member,Female,Sports and travel,7798.4,9,3509.28,73694.88,3/14/2019,14:19,Ewallet,70185.6,4.761904762,3509.28,7.4
+148-41-7930,West,Hyderabad,Normal,Male,Health and beauty,7996.8,7,2798.88,58776.48,1/23/2019,10:33,Cash,55977.6,4.761904762,2798.88,6.1
+189-40-5216,North,Pune,Normal,Male,Electronic accessories,7709.6,7,2698.36,56665.56,1/9/2019,11:40,Cash,53967.2,4.761904762,2698.36,6.0
+374-38-5555,South,Bangalore,Normal,Female,Fashion accessories,5096.8,5,1274.2,26758.2,2/7/2019,19:30,Ewallet,25484.0,4.761904762,1274.2,8.5
+764-44-8999,North,Lucknow,Normal,Female,Health and beauty,1180.8,2,118.08,2479.68,2/18/2019,14:42,Ewallet,2361.6,4.761904762,118.08,4.3
+552-44-5977,South,Mumbai,Member,Male,Health and beauty,4960.0,8,1984.0,41664.0,1/3/2019,19:08,Credit card,39680.0,4.761904762,1984.0,6.2
+267-62-7380,West,Mumbai,Member,Male,Electronic accessories,6587.2,10,3293.6,69165.6,3/29/2019,19:12,Ewallet,65872.0,4.761904762,3293.6,4.3
+430-53-4718,North,Lucknow,Member,Male,Health and beauty,6029.6,8,2411.84,50648.64,1/28/2019,15:46,Credit card,48236.8,4.761904762,2411.84,8.4
+886-18-2897,West,Chennai,Normal,Female,Food and beverages,4524.8,5,1131.2,23755.2,3/22/2019,19:06,Credit card,22624.0,4.761904762,1131.2,4.5
+602-16-6955,North,Delhi,Normal,Female,Sports and travel,6128.0,10,3064.0,64344.0,1/24/2019,18:10,Ewallet,61280.0,4.761904762,3064.0,6.0
+745-74-0715,South,Mumbai,Normal,Male,Electronic accessories,4642.4,2,464.24,9749.04,3/10/2019,20:46,Ewallet,9284.8,4.761904762,464.24,8.8
+690-01-6631,North,Hyderabad,Normal,Male,Fashion accessories,1399.2,10,699.6,14691.6,2/22/2019,18:35,Ewallet,13992.0,4.761904762,699.6,6.6
+652-49-6720,South,Hyderabad,Member,Female,Electronic accessories,4876.0,1,243.8,5119.8,2/18/2019,11:40,Ewallet,4876.0,4.761904762,243.8,5.9
+233-67-5758,North,Kolkata,Normal,Male,Health and beauty,3228.0,1,161.4,3389.4,1/29/2019,13:46,Ewallet,3228.0,4.761904762,161.4,6.2
+303-96-2227,South,Jaipur,Normal,Female,Home and lifestyle,7790.4,10,3895.2,81799.2,3/2/2019,17:16,Ewallet,77904.0,4.761904762,3895.2,4.4
+727-02-1313,North,Ahmedabad,Member,Male,Food and beverages,2547.2,1,127.36,2674.56,2/9/2019,13:22,Cash,2547.2,4.761904762,127.36,7.7
+347-56-2442,East,Mumbai,Normal,Male,Home and lifestyle,5265.6,1,263.28,5528.88,2/22/2019,15:33,Cash,5265.6,4.761904762,263.28,4.1
+849-09-3807,North,Lucknow,Member,Female,Fashion accessories,7067.2,7,2473.52,51943.92,2/18/2019,13:28,Cash,49470.4,4.761904762,2473.52,6.6
